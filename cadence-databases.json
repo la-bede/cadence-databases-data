@@ -1,8 +1,8 @@
 {
   "format": "cadence-databases-backup",
   "version": 1,
-  "exported": "2026-12-11 18:57:49",
-  "meta": {"counters":{"tune":203,"setting":208,"record":67,"artist":59,"comment":171,"composer":19},"username":"","default_tempo":180,"tempo_180":true,"track_labels":true,"album_titles":true,"created":"2026-12-05 23:16:48"},
+  "exported": "2026-12-12 13:17:21",
+  "meta": {"counters":{"tune":203,"setting":208,"record":67,"artist":59,"comment":171,"composer":19},"username":"La Bède","default_tempo":180,"tempo_180":true,"track_labels":true,"album_titles":true,"created":"2026-12-05 23:16:48"},
   "license": "ODbL-1.0",
   "source": "https://la-bede.github.io/cadence-databases/",
   "tunes": [
