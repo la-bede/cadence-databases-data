@@ -50,7 +50,7 @@
    "unit": "1/8",
    "mode": "Fmajor",
    "dance": "Bourrée 3 temps",
-   "abc": "F2 GA B2S||cd c2 cd|cB c2 d2|c2 Bc BA|GFGA B2|\ncd c2 cd|cB c2 d2|c2 Bc BA|GFGA B2|\n|:A2 G2 F2||~_E2 C4|C3 D _E2|F2 GA B2|GA G2 F2|\n~_E2 C4|C3 D _E2|1 F4 G2:|2 FGF_E FG||"
+   "abc": "F2 GA B2S||cd c2 cd|cB c2 d2|c2 Bc BA|GF GA B2|\ncd c2 cd|cB c2 d2|c2 Bc BA|GF GA B2|\n|:A2 G2 F2||~_E2 C4|C3 D _E2|F2 GA B2|GA G2 F2|\n~_E2 C4|C3 D _E2|1 F4 G2:|2 FG F_E FG||"
   },
   "7": {
    "tune_id": "6",
@@ -58,13 +58,13 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Jota",
-   "abc": "\"Dm\"df ed fe|df ed fe|(3ded- dc B2-|B4 z B|\n\"Eb\"_e6-|e2 dc BA|\"Gm\"(3BcB- BA G2-|G4 z G|\n\"Dm\"A6-|G2 (3GAG FG|(3ABA- AF D2-|D4 z2|\n|:DA AA AA|AA (3GAG FG|(3ABA- AF D2-|D4 z2:|\n(3DBA GA Bc|\"Gm\"de (3fed c/B/A/G/|\"A7\"(3ABA- AF D2-|\"Dm\"D4 z2|\nDA AA AA|AA (3GAG FG|(3ABA- AF D2-|D4 z2|\n(3DBA GA Bc|\"Gm\"de (3f/g/f/ e fg|\"A7\"(3a/b/a/- a2 f d2||\n\"Dm\"z2 df ef|(3d/e/d/ c d4-|\"Gm\"d2 cB AG|\"Dm\"(3A/B/A/ F D4-|\nD z df ef|(3d/e/d/ c d4-|\"Gm\"d2 cB AG|\"A7\"A6-|\nA z df ef|\"Dm\"(3d/e/d/ c d4-|\"Gm\"d2 cB AG|\"Dm\"(3ABA DF A2-|\nA3 z cA|\"Gm\"(3BcB GB d2-|d4 BG|\"Dm\"(3ABA D2 F2|\nA2 c2 A2|\"Gm\"B2 GA Bc|de f2 G2|\"Dm\"(3ABA DE FG|\nAB c2 A2|\"Gm\"(3BcB GB d2-|d4 BG|\"Dm\"(3BAG A4-||\nA2 z2 (3EDC|\"Gm\"B2 (3cBA B2|(3cBA B2 d2|\"Dm\"z2 (3BAG A2|\n(3BAG A2 c2|\"Gm\"z2 (3AGF G2|(3AGF G2 A2|\"Dm\"z2 (3GFE F2|\n(3GFE F2 G2|\"A7\"z2 (3FED E2|(3FED E2 (3FGF|\"Dm\"D6-|\nD2 z2 (3EDC|\"Gm\"G2 (3AGF G2|(3AGF G2 A2|\"Dm\"z2 (3GFE F2|\n(3GFE F2 G2|\"A7\"z2 (3FED E2|(3FED E2 (3FGF|\"Dm\"D6-||\nD z (3BAG AF|DF AF AF|DF AF dFO||\nD6-|D2 z2 DA|\"Gm\"G3 B A-B|\"A7\"G-A F-G E-F|\n\"Dm\"D6-|D z (3BAG AF|DF AF AF|DF AF dF|\nD6-|D2 z2 DA|\"Gm\"G3 B A-B|\"A7\"G-A F-G E-F|\n\"Dm\"D6-|D6-|D2 (3z2 d2 e2|f2 (3e2 f2 g2|\nf3 (3f/e/d/ (3efe|d6-|d2 z d g2-|\"Gm\"g2 fe fd|\n\"A7\"(3efe- e^c A2-|\"Dm\"A6-|A2 (3z2 d2 e2|f2 (3e2 f2 g2|\nf3 (3f/e/d/ (3efe|d6-|d2 z d g2-|\"Gm\"g2 fe fd|\n\"A7\"(3efe- e^c A2|\"Gm\"(3BcB- B2 AG|\"Dm\"(3ABA- A2 GF|\"A7\"(3GAG- G2 FE|\n\"Dm\"D6-|D2 z d g2-|\"Gm\"g2 fe fd|\"A7\"(3efe- e^c A2|\n\"Gm\"(3BcB- B2 AG|\"Dm\"(3ABA- A2 GF|D2 (3FGF FE||\nD3 F AF|DF AF AF|\"Gm\"G3 B A-B|\"A7\"G-A F-G E-F|\n\"Dm\"D3 F AF|DF AF AF|(3AGFGA(3GFE|FG(3FEDEF|\"Dm\"D6-|D2z4||\nO D6-|D2 z2 GB|\"Gm\"GB GB GB|GB GB GB|\n\"Dm\"FA FA FA|FA FA FA|\"A7\"(3FED E4-|E2 {F}EF ED|\n\"Dm\"D6-|D2 z2 de|\"Dm\"(3fgf ef\"Gm\"(3gag|fg\"A7\"(3aba af|\n\"Dm\"(3fed\"A7\"(3efe d2-|\"Dm\"d6-|d2 z4||"
+   "abc": "\"Dm\"df ed fe|df ed fe|(3ded- dc B2-|B4 z B|\n\"Eb\"_e6-|e2 dc BA|\"Gm\"(3BcB- BA G2-|G4 z G|\n\"Dm\"A6-|G2 (3GAG FG|(3ABA- AF D2-|D4 z2|\n|:DA AA AA|AA (3GAG FG|(3ABA- AF D2-|D4 z2:|\n(3DBA GA Bc|\"Gm\"de (3fed c/B/A/G/|\"A7\"(3ABA- AF D2-|\"Dm\"D4 z2|\nDA AA AA|AA (3GAG FG|(3ABA- AF D2-|D4 z2|\n(3DBA GA Bc|\"Gm\"de (3f/g/f/ e fg|\"A7\"(3a/b/a/- a2 f d2||\n\"Dm\"z2 df ef|(3d/e/d/ c d4-|\"Gm\"d2 cB AG|\"Dm\"(3A/B/A/ F D4-|\nD z df ef|(3d/e/d/ c d4-|\"Gm\"d2 cB AG|\"A7\"A6-|\nA z df ef|\"Dm\"(3d/e/d/ c d4-|\"Gm\"d2 cB AG|\"Dm\"(3ABA DF A2-|\nA3 z cA|\"Gm\"(3BcB GB d2-|d4 BG|\"Dm\"(3ABA D2 F2|\nA2 c2 A2|\"Gm\"B2 GA Bc|de f2 G2|\"Dm\"(3ABA DE FG|\nAB c2 A2|\"Gm\"(3BcB GB d2-|d4 BG|\"Dm\"(3BAG A4-||\nA2 z2 (3EDC|\"Gm\"B2 (3cBA B2|(3cBA B2 d2|\"Dm\"z2 (3BAG A2|\n(3BAG A2 c2|\"Gm\"z2 (3AGF G2|(3AGF G2 A2|\"Dm\"z2 (3GFE F2|\n(3GFE F2 G2|\"A7\"z2 (3FED E2|(3FED E2 (3FGF|\"Dm\"D6-|\nD2 z2 (3EDC|\"Gm\"G2 (3AGF G2|(3AGF G2 A2|\"Dm\"z2 (3GFE F2|\n(3GFE F2 G2|\"A7\"z2 (3FED E2|(3FED E2 (3FGF|\"Dm\"D6-||\nD z (3BAG AF|DF AF AF|DF AF dFO||\nD6-|D2 z2 DA|\"Gm\"G3 B A-B|\"A7\"G-A F-G E-F|\n\"Dm\"D6-|D z (3BAG AF|DF AF AF|DF AF dF|\nD6-|D2 z2 DA|\"Gm\"G3 B A-B|\"A7\"G-A F-G E-F|\n\"Dm\"D6-|D6-|D2 (3z2 d2 e2|f2 (3e2 f2 g2|\nf3 (3f/e/d/ (3efe|d6-|d2 z d g2-|\"Gm\"g2 fe fd|\n\"A7\"(3efe- e^c A2-|\"Dm\"A6-|A2 (3z2 d2 e2|f2 (3e2 f2 g2|\nf3 (3f/e/d/ (3efe|d6-|d2 z d g2-|\"Gm\"g2 fe fd|\n\"A7\"(3efe- e^c A2|\"Gm\"(3BcB- B2 AG|\"Dm\"(3ABA- A2 GF|\"A7\"(3GAG- G2 FE|\n\"Dm\"D6-|D2 z d g2-|\"Gm\"g2 fe fd|\"A7\"(3efe- e^c A2|\n\"Gm\"(3BcB- B2 AG|\"Dm\"(3ABA- A2 GF|D2 (3FGF FE||\nD3 F AF|DF AF AF|\"Gm\"G3 B A-B|\"A7\"G-A F-G E-F|\n\"Dm\"D3 F AF|DF AF AF|(3AGF GA (3GFE|FG (3FED EF|\"Dm\"D6-|D2z4||\nO D6-|D2 z2 GB|\"Gm\"GB GB GB|GB GB GB|\n\"Dm\"FA FA FA|FA FA FA|\"A7\"(3FED E4-|E2 {F}EF ED|\n\"Dm\"D6-|D2 z2 de|\"Dm\"(3fgf ef \"Gm\"(3gag|fg \"A7\"(3aba af|\n\"Dm\"(3fed \"A7\"(3efe d2-|\"Dm\"d6-|d2 z4||"
   },
   "8": {
    "tune_id": "7",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Fmajor",
+   "mode": "Gdorian",
    "dance": "Bourrée 3 temps",
    "abc": "z4 D2|:G2 FE D2|~E2 D3 A,|B,A, B,C D2|EF G2 EF|\nG2 FE D2|~E2 D3 A,|B,A, B,C D2|1 ED C2 D2:|2 ED C4||\n|:B,A, B,C D2|ED C2 EF|GF ED FE|DC B,C A,2|\nB,A, B,C D2|ED C2 EF|GF ED FE|1 D4 A,2:|2 D4 D2||"
   },
@@ -98,7 +98,7 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Polka",
-   "abc": "|:\"Dm\"D3 E|F2 ED|\"A7\"^C2 D2|E4|\nF2 D2|^C2 D2|EFED|^C2 A,2|\n\"Dm\"D3 E|F2 ED|\"A7\"^C2 D2|E4|\nF2 D2|^C2 D2|EFE^C|1 \"Dm\"D4:|2 \"Dm\"D2 A,2||\n|:D3 E|F2 ED|^C2 D2|E2 A=B|\n\"A7\"A3 G|F2 ED|^CDED|^C2 A,2|\n\"Gm\"D3 E|F2 ED|^C2 D2|E2 A=B|\n\"A7\"A3 G|F2 ED|^CDEC|\"Dm\"D2 A,2:|"
+   "abc": "|:\"Dm\"D3 E|F2 ED|\"A7\"^C2 D2|E4|\nF2 D2|^C2 D2|EF ED|^C2 A,2|\n\"Dm\"D3 E|F2 ED|\"A7\"^C2 D2|E4|\nF2 D2|^C2 D2|EF E^C|1 \"Dm\"D4:|2 \"Dm\"D2 A,2||\n|:D3 E|F2 ED|^C2 D2|E2 A=B|\n\"A7\"A3 G|F2 ED|^CD ED|^C2 A,2|\n\"Gm\"D3 E|F2 ED|^C2 D2|E2 A=B|\n\"A7\"A3 G|F2 ED|^CD EC|\"Dm\"D2 A,2:|"
   },
   "13": {
    "tune_id": "12",
@@ -122,7 +122,7 @@
    "unit": "1/8",
    "mode": "Fmajor",
    "dance": "Saut",
-   "abc": "|:\"F\"c2 cB|A2 A2|\"C7\"GABG|\"F\"A2 F2|\nc2 cB|A2 A2|\"C7\"GABG|\"F\"F4:|\n|:\"C7\"G G2 G-|G4|cBAG|\"F\"A2 F2|\n\"C7\"G G2 G-|G4|cBAG|\"F\"F4:|c4|\"etc...\" A4|"
+   "abc": "|:\"F\"c2 cB|A2 A2|\"C7\"GA BG|\"F\"A2 F2|\nc2 cB|A2 A2|\"C7\"GA BG|\"F\"F4:|\n|:\"C7\"G G2 G-|G4|cB AG|\"F\"A2 F2|\n\"C7\"G G2 G-|G4|cB AG|\"F\"F4:|c4|\"etc...\" A4|"
   },
   "16": {
    "tune_id": "15",
@@ -138,7 +138,7 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Mazurka",
-   "abc": "z2 z E FE|:\"Dm\"A,2 D^C DE|FEDE FE|A,2 D^C DE|1 \"A7\"D3 E FE:|2 \"A7\"D3 A, DF||\n|:\"Dm\"A2 A=B AG|A2 =BA GF|\"A7\"EDEF GE|F2 E2 DE|\n\"Dm\"A2 A=B AG|A2 =BA GF|\"A7\"EDEG EF|1 \"Dm\"D3 A, DF:|2 \"Dm\"D3 E FE||"
+   "abc": "z2 z E FE|:\"Dm\"A,2 D^C DE|FE DE FE|A,2 D^C DE|1 \"A7\"D3 E FE:|2 \"A7\"D3 A, DF||\n|:\"Dm\"A2 A=B AG|A2 =BA GF|\"A7\"ED EF GE|F2 E2 DE|\n\"Dm\"A2 A=B AG|A2 =BA GF|\"A7\"ED EG EF|1 \"Dm\"D3 A, DF:|2 \"Dm\"D3 E FE||"
   },
   "18": {
    "tune_id": "17",
@@ -146,7 +146,7 @@
    "unit": "1/8",
    "mode": "Aminor",
    "dance": "Mazurka",
-   "abc": "z2 z A2 B|:\"Am\"e2 e^f ed|e4 dc|\"E7\"BABc dB|c2 B2 AB|\n\"Am\"e2 e^f ed|e4 dc|\"E7\"BABd Bc|1 \"Am\"A3 A2 B:|2 \"Am\"A3 B cB||\nEAA^G AB|cBAB cB|EAA^G AB|A3 B cB|\nEAA^G AB|cBAB cB|EAA^G AB|A3 A2 B||"
+   "abc": "z2 z A2 B|:\"Am\"e2 e^f ed|e4 dc|\"E7\"BA Bc dB|c2 B2 AB|\n\"Am\"e2 e^f ed|e4 dc|\"E7\"BA Bd Bc|1 \"Am\"A3 A2 B:|2 \"Am\"A3 B cB||\nEA A^G AB|cB AB cB|EA A^G AB|A3 B cB|\nEA A^G AB|cB AB cB|EA A^G AB|A3 A2 B||"
   },
   "19": {
    "tune_id": "18",
@@ -154,7 +154,7 @@
    "unit": "1/8",
    "mode": "Amixolydian",
    "dance": "Mazurka",
-   "abc": "z4 A2|:\"A\"e4 Ac|\"G\"B4 GB|\"A\"AGFE Ac|e4 Ac|\n\"G\"B4 GB|1 \"A\"A4 A2:|2 \"A\"A3 E AB||\n|:c2 cd BA|c2 cd BG|\"G\"B2 B2 GB|\"A\"AGF E AB|\nc2 cd BA|c2 cd BG|\"G\"B2 B2 GB|1 \"A\"A3 E AB:|2 \"A\"A4 E2||"
+   "abc": "z4 A2|:\"A\"e4 Ac|\"G\"B4 GB|\"A\"AG FE Ac|e4 Ac|\n\"G\"B4 GB|1 \"A\"A4 A2:|2 \"A\"A3 E AB||\n|:c2 cd BA|c2 cd BG|\"G\"B2 B2 GB|\"A\"AG FE AB|\nc2 cd BA|c2 cd BG|\"G\"B2 B2 GB|1 \"A\"A3 E AB:|2 \"A\"A4 E2||"
   },
   "20": {
    "tune_id": "19",
@@ -178,7 +178,7 @@
    "unit": "1/8",
    "mode": "Fminor",
    "dance": "Bourrée 2 temps",
-   "abc": "\"Fm\"cA GA|\"C7\"=E2 C2|\"Fm\"F>A\"C7\"G=E|\"Fm\"F2 z G|\n|:\"Fm\"F>G AB|\"C7\"c2 G2|c>A GA|GG/G/ GG|\n\"Fm\"F>G AB|\"C7\"c2 G2|c>A GA|1 G3 G:|2 G3c||\n|:\"Fm\"c>A GA|\"C7\"=E2 CC|\"Fm\"FA GA|\"C7\"GG/G/ Gc|\n\"Fm\"c>A GA|\"C7\"=E2 CC|\"Fm\"FA\"C7\"G=E|\"Fm\"F2 z c:|"
+   "abc": "\"Fm\"cA GA|\"C7\"=E2 C2|\"Fm\"F>A \"C7\"G=E|\"Fm\"F2 z G|\n|:\"Fm\"F>G AB|\"C7\"c2 G2|c>A GA|GG/G/ GG|\n\"Fm\"F>G AB|\"C7\"c2 G2|c>A GA|1 G3 G:|2 G3c||\n|:\"Fm\"c>A GA|\"C7\"=E2 CC|\"Fm\"FA GA|\"C7\"GG/G/ Gc|\n\"Fm\"c>A GA|\"C7\"=E2 CC|\"Fm\"FA \"C7\"G=E|\"Fm\"F2 z c:|"
   },
   "23": {
    "tune_id": "22",
@@ -194,7 +194,7 @@
    "unit": "1/8",
    "mode": "Aminor",
    "dance": "Bourrée 2 temps",
-   "abc": "|:\"Am\"e>d ef|afed|e>d ef|e2 A/B/c/d/|\ne>d ef|afed|e>d ef|1 e2 A2:|2 e2 z2||\n|:\"G\"d>c de|dcBd|\"F\"cAAB|cABc|\n\"G\"d>c de|dcBd|\"F\"cA\"G\"BG|\"Am\"A2 z2:|"
+   "abc": "|:\"Am\"e>d ef|af ed|e>d ef|e2 A/B/c/d/|\ne>d ef|af ed|e>d ef|1 e2 A2:|2 e2 z2||\n|:\"G\"d>c de|dc Bd|\"F\"cA AB|cA Bc|\n\"G\"d>c de|dc Bd|\"F\"cA \"G\"BG|\"Am\"A2 z2:|"
   },
   "25": {
    "tune_id": "24",
@@ -210,7 +210,7 @@
    "unit": "1/8",
    "mode": "Aminor",
    "dance": "Bourrée 2 temps",
-   "abc": "z2 Ac|:\"Am\"A>B cd|\"G\"B>B cB|\"Am\"A2\"G\"G2|\"Am\"A2 Ac|\nA>B cd|\"G\"B>B cB|\"Am\"A2\"G\"G2|1 \"Am\"A2 Ac:|2 \"Am\"A2 cd||\n\"C\"e3 g|\"G\"d2 cB|\"Am\"A2 c/A/c|\"G\"cB cd|\n\"C\"e3 g|\"G\"d2 cB|\"Am\"A2 c/A/c|\"G\"B2 cd|\n\"C\"e3 g|\"G\"d2 cB|\"Am\"A2 c/A/c|\"G\"cB cd|\n\"C\"e3 e|\"G\"fedc|\"Am\"A2\"G\"G2|\"Am\"A2 Ac||"
+   "abc": "z2 Ac|:\"Am\"A>B cd|\"G\"B>B cB|\"Am\"A2\"G\"G2|\"Am\"A2 Ac|\nA>B cd|\"G\"B>B cB|\"Am\"A2\"G\"G2|1 \"Am\"A2 Ac:|2 \"Am\"A2 cd||\n\"C\"e3 g|\"G\"d2 cB|\"Am\"A2 c/A/c|\"G\"cB cd|\n\"C\"e3 g|\"G\"d2 cB|\"Am\"A2 c/A/c|\"G\"B2 cd|\n\"C\"e3 g|\"G\"d2 cB|\"Am\"A2 c/A/c|\"G\"cB cd|\n\"C\"e3 e|\"G\"fe dc|\"Am\"A2\"G\"G2|\"Am\"A2 Ac||"
   },
   "27": {
    "tune_id": "26",
@@ -218,7 +218,7 @@
    "unit": "1/8",
    "mode": "Fminor",
    "dance": "Bourrée 3 temps",
-   "abc": "z4c2|:\"Fm\"c4 B2|A2\"C7\"G4|BG A2 F2|=E2 F2 G2|\n\"Fm\"c4 B2|A2\"C7\"G4|BG A2 G2|1 \"Fm\"F3 GAB:|[2 \"Fm\"F4C2||\n|:F4 =E2|F2\"C7\"G4|BG A2 F2|=E2 C=D EC|\n\"Fm\"F4 =E2|F2\"C7\"G4|BG A2 G2|1 \"Fm\"F4C2:|2 \"Fm\"F3 G AB||"
+   "abc": "z4c2|:\"Fm\"c4 B2|A2\"C7\"G4|BG A2 F2|=E2 F2 G2|\n\"Fm\"c4 B2|A2\"C7\"G4|BG A2 G2|1 \"Fm\"F3 G AB:|[2 \"Fm\"F4C2||\n|:F4 =E2|F2\"C7\"G4|BG A2 F2|=E2 C=D EC|\n\"Fm\"F4 =E2|F2\"C7\"G4|BG A2 G2|1 \"Fm\"F4C2:|2 \"Fm\"F3 G AB||"
   },
   "28": {
    "tune_id": "27",
@@ -274,7 +274,7 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Bourrée 3 temps",
-   "abc": "|:\"Dm\"FGFE FG|FE D4|FGFE FG|A=BAG FE|\nFGFE FG|FE D4|FGFE FG|\"A7\"A6:|\n|:\"Dm\"FGFE DC|=B,C A,4|B,CB,A, B,C|D2 EF G2|\nFGFE DC|=B,C A,4|B,CB,A, B,C|D6:|"
+   "abc": "|:\"Dm\"FG FE FG|FE D4|FG FE FG|A=B AG FE|\nFG FE FG|FE D4|FG FE FG|\"A7\"A6:|\n|:\"Dm\"FG FE DC|=B,C A,4|B,C B,A, B,C|D2 EF G2|\nFG FE DC|=B,C A,4|B,C B,A, B,C|D6:|"
   },
   "35": {
    "tune_id": "34",
@@ -290,7 +290,7 @@
    "unit": "1/8",
    "mode": "Fmajor",
    "dance": "Bourrée 3 temps",
-   "abc": "|:\"C7\"G3 A B2|c3 B cd|c2 B4|c3 d c2|\nc2 Bc BA|GAB GAB|c3 B cd|c2 B4|\nc3 d c2|c2 Bc BA|1 G6:|2 G2 c3 B||\nG2 c3 B|G2 GA GF|E2 C4|C2 D2 E2|\n\"F\"F2 GA GF|\"C7\"G2 c3 B|G2 c3 B|G2 GA GF|\nE2 C4|C2 D2 E2|\"F\"F2 GA\"C7\"GE|\"F\"F6||"
+   "abc": "|:\"C7\"G3 A B2|c3 B cd|c2 B4|c3 d c2|\nc2 Bc BA|GAB GAB|c3 B cd|c2 B4|\nc3 d c2|c2 Bc BA|1 G6:|2 G2 c3 B||\nG2 c3 B|G2 GA GF|E2 C4|C2 D2 E2|\n\"F\"F2 GA GF|\"C7\"G2 c3 B|G2 c3 B|G2 GA GF|\nE2 C4|C2 D2 E2|\"F\"F2 GA \"C7\"GE|\"F\"F6||"
   },
   "37": {
    "tune_id": "36",
@@ -298,7 +298,7 @@
    "unit": "1/8",
    "mode": "Fmajor",
    "dance": "Bourrée 3 temps",
-   "abc": "|:\"C7\"c2 Bc BA|G2 c4|G2 AB c2|BAGA F2|\n\"C7\"c2 dc BA|G2 c4|GABG EG|\"F\"F6:|\n|:\"F\"F3 E F2|\"C7\"A2 G4|G2 AB c2|BAGA F2|\nF3 E F2|A2 G4|\"C7\"GABG EG|\"F\"F6:|"
+   "abc": "|:\"C7\"c2 Bc BA|G2 c4|G2 AB c2|BA GA F2|\n\"C7\"c2 dc BA|G2 c4|GA BG EG|\"F\"F6:|\n|:\"F\"F3 E F2|\"C7\"A2 G4|G2 AB c2|BA GA F2|\nF3 E F2|A2 G4|\"C7\"GA BG EG|\"F\"F6:|"
   },
   "38": {
    "tune_id": "37",
@@ -306,7 +306,7 @@
    "unit": "1/8",
    "mode": "Fmajor",
    "dance": "Cercle circassien",
-   "abc": "|:\"F\"A3 A2 G|\"C7\"G2 A G2 F|\"F\"ABA AGF|\"C7\"GAG GFG|\n\"F\"A3 A2 G|\"C7\"G2 A G2 F|\"F\"ABA ABc|\"C7\"G3 GAB:|\n|:\"F\"c2 d c2 A|cde\"Bb\"f2 c|\"F\"ABA AGF|\"C\"GAG GAB|\n\"F\"c2 d c2 A|cde\"Bb\"f2 c|\"F\"ABA\"C7\"GAG|1 \"F\"F3\"C7\"GAB:|2 \"F\"F3\"C7\"[EG]3||"
+   "abc": "|:\"F\"A3 A2 G|\"C7\"G2 A G2 F|\"F\"ABA AGF|\"C7\"GAG GFG|\n\"F\"A3 A2 G|\"C7\"G2 A G2 F|\"F\"ABA ABc|\"C7\"G3 GAB:|\n|:\"F\"c2 d c2 A|cde\"Bb\"f2 c|\"F\"ABA AGF|\"C\"GAG GAB|\n\"F\"c2 d c2 A|cde\"Bb\"f2 c|\"F\"ABA \"C7\"GAG|1 \"F\"F3\"C7\"GAB:|2 \"F\"F3\"C7\"[EG]3||"
   },
   "39": {
    "tune_id": "38",
@@ -394,15 +394,15 @@
    "unit": "1/8",
    "mode": "Fmajor",
    "dance": "Mazurka",
-   "abc": "z4 CC|:\"F\"F2 FG AF|A2 G2 GA|\"C7\"BAGF GA|A2 G2 CC|\n\"F\"F2 FG AF|A2 G2 GA|\"C7\"BAGF GE|\"F\"F4 CC:|\n|:c2 B2 GB|A2 F2 _EF|\"Eb\"GAGF _EF|G3 A BG|\n\"F\"c2 B2 GB|A2 F2 _EF|\"Eb\"G2 B2 AG|\"F\"F4 CC:|"
+   "abc": "z4 CC|:\"F\"F2 FG AF|A2 G2 GA|\"C7\"BA GF GA|A2 G2 CC|\n\"F\"F2 FG AF|A2 G2 GA|\"C7\"BA GF GE|\"F\"F4 CC:|\n|:c2 B2 GB|A2 F2 _EF|\"Eb\"GA GF _EF|G3 A BG|\n\"F\"c2 B2 GB|A2 F2 _EF|\"Eb\"G2 B2 AG|\"F\"F4 CC:|"
   },
   "50": {
    "tune_id": "49",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Fmajor",
+   "mode": "Gdorian",
    "dance": "Mazurka",
-   "abc": "z2 z2 GG|:G2 D2 _EF|G2 G2 cc|c3 G AB|c4 GG|\nG2 D2 _EF|G2 G2 cc|c3 G AB|c4 Ac||\n\"F\"AGAF GA|\"Bb\"B2 B2 GA|\"Eb\"GF_EF (3GAB|\"F\"c4 Ac|\nAGAF GA|\"Eb\"B2 B4|\"Ab\"_A3\"Eb\"G3|\"Bb\"F4 GG:|"
+   "abc": "z2 z2 GG|:G2 D2 _EF|G2 G2 cc|c3 G AB|c4 GG|\nG2 D2 _EF|G2 G2 cc|c3 G AB|c4 Ac||\n\"F\"AG AF GA|\"Bb\"B2 B2 GA|\"Eb\"GF _EF (3GAB|\"F\"c4 Ac|\nAG AF GA|\"Eb\"B2 B4|\"Ab\"_A3\"Eb\"G3|\"Bb\"F4 GG:|"
   },
   "51": {
    "tune_id": "50",
@@ -418,7 +418,7 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Rondeau",
-   "abc": "|:\"Dm\"AA GG|{=E} F_E DF|AA GG|{=E} F_E D2:|\n|:F>GAB|AF A>F|(3FFG (3ABA|1 (3GF=E FD:|2 (3GF_E D2||"
+   "abc": "|:\"Dm\"AA GG|{=E} F_E DF|AA GG|{=E} F_E D2:|\n|:F>G AB|AF A>F|(3FFG (3ABA|1 (3GF=E FD:|2 (3GF_E D2||"
   },
   "53": {
    "tune_id": "52",
@@ -442,7 +442,7 @@
    "unit": "1/8",
    "mode": "Dmixolydian",
    "dance": "Rondeau",
-   "abc": "|:\"D\"D^FG A2 A|\"G\"dcB\"D\"A2 A|(4:6:4D/E/^F/G/ A2 A|1 \"G\"d3\"D\"A3:|2 \"G\"d3\"D\"(2:3:2AB||\n|:\"C\"c2 A\"G\"B2 G|\"D\"ABA\"G\"GAB|\"C\"c2 A\"G\"B2 G|1 \"D\"~A3\"G\"GAB:|2 \"D\"~A3\"G\"G3||"
+   "abc": "|:\"D\"D^FG A2 A|\"G\"dcB\"D\"A2 A|(4:6:4D/E/^F/G/ A2 A|1 \"G\"d3\"D\"A3:|2 \"G\"d3\"D\"(2:3:2AB||\n|:\"C\"c2 A\"G\"B2 G|\"D\"ABA \"G\"GAB|\"C\"c2 A\"G\"B2 G|1 \"D\"~A3\"G\"GAB:|2 \"D\"~A3\"G\"G3||"
   },
   "56": {
    "tune_id": "54",
@@ -504,7 +504,7 @@
    "tune_id": "61",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Fmajor",
+   "mode": "Dminor",
    "dance": "Bourrée 3 temps",
    "abc": "|:\"A7\"EFG EFG|\"Dm\"AG FE D2|\"A7\"EFG EFG|A=B AG A2|\nEFG EFG|\"Dm\"AG FE D2|\"A7\"EFG EFG|A6:|\n|:EFG A,=B,^C|\"Dm\"D2 EF ED|\"A7\"~^C2 =B,C B,C|\"ré\"D2 E4|\nEFG A,=B,^C|\"Dm\"D2 EF ED|\"A7\"~^C2 =B,C B,C|\"Dm\"D6:|"
   },
@@ -522,13 +522,13 @@
    "unit": "1/8",
    "mode": "Fmajor",
    "dance": "Bourrée 3 temps",
-   "abc": "|:\"F\"c2 Bc BA|\"C7\"GA\"F\"c2 AB|c2 Bc BA|\"C7\"GA B2 G2|\n\"F\"c2 Bc BA|\"C7\"GA\"F\"c2 AB|c2 Bc BA|\"C7\"GA\"F\"F4:|\n|:\"F\"c2 Bc BA|\"C7\"GA\"F\"F4|~F2 EF GA|\"C7\"GABG AB|\n\"F\"c2 Bc BA|\"C7\"GA\"F\"F4|~F2 EF GA|\"C7\"GE\"F\"F4:|"
+   "abc": "|:\"F\"c2 Bc BA|\"C7\"GA\"F\"c2 AB|c2 Bc BA|\"C7\"GA B2 G2|\n\"F\"c2 Bc BA|\"C7\"GA\"F\"c2 AB|c2 Bc BA|\"C7\"GA\"F\"F4:|\n|:\"F\"c2 Bc BA|\"C7\"GA\"F\"F4|~F2 EF GA|\"C7\"GA BG AB|\n\"F\"c2 Bc BA|\"C7\"GA\"F\"F4|~F2 EF GA|\"C7\"GE\"F\"F4:|"
   },
   "66": {
    "tune_id": "64",
    "meter": "2/4",
    "unit": "1/8",
-   "mode": "Cmajor",
+   "mode": "Gmixolydian",
    "dance": "Rigodon",
    "abc": "z2 G2-|:Gc _Bc|dc c2|cG Ac|cG AF|\nGc _Bc|dc c2|GA GA|GF F2:|\nCD EF|GF G=B|A2 GA|GF F2|\nCD EF|GF G=B|A2 GA|GF F2|\nGA GA|GF F2|GA GA|F2 G2||"
   },
@@ -602,7 +602,7 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Bourrée 3 temps",
-   "abc": "z4 G2|:~F2 ED CD|E2 A2 =BA|GFED CD|E4 G2|\n~F2 ED CD|E2 A2 =BA|GFED CD|E4 G2:|\n|:F2 ED CB,|A,2 B,A, B,C|D2 EF ED|CD E2 G2|\nF2 ED CB,|A,2 B,A, B,C|1 D2 EF EF|D4 G2:|2 D2 EF EC|D4 G2||"
+   "abc": "z4 G2|:~F2 ED CD|E2 A2 =BA|GF ED CD|E4 G2|\n~F2 ED CD|E2 A2 =BA|GF ED CD|E4 G2:|\n|:F2 ED CB,|A,2 B,A, B,C|D2 EF ED|CD E2 G2|\nF2 ED CB,|A,2 B,A, B,C|1 D2 EF EF|D4 G2:|2 D2 EF EC|D4 G2||"
   },
   "76": {
    "tune_id": "74",
@@ -634,7 +634,7 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Scottish",
-   "abc": "|:\"Dm\"A2 G2|\"A7\"EF GE|A2 G2|E4|\nAG FE|D^C DE|\"Dm\"FD \"A7\"ED|^C2 A,2|\nA2 G2|EF GE|A2 G2|E4|\nAG FE|D^C DE|\"Dm\"FD \"A7\"E^C|\"Dm\"D4:|\n|:\"A7\"A,=B, ^CA,|\"Dm\"D2 EF|\"A7\"ED ^CD|E4|\nA,=B, ^CA,|\"Dm\"D^CDE|\"A7\"FDED|^C2 A,2|\nA,=B, ^CA,|\"Dm\"D2 EF|\"A7\"ED ^CD|E4|\nA,=B, ^CA,|\"Dm\"D^C DE|\"A7\"FD E^C|\"Dm\"D4:|"
+   "abc": "|:\"Dm\"A2 G2|\"A7\"EF GE|A2 G2|E4|\nAG FE|D^C DE|\"Dm\"FD \"A7\"ED|^C2 A,2|\nA2 G2|EF GE|A2 G2|E4|\nAG FE|D^C DE|\"Dm\"FD \"A7\"E^C|\"Dm\"D4:|\n|:\"A7\"A,=B, ^CA,|\"Dm\"D2 EF|\"A7\"ED ^CD|E4|\nA,=B, ^CA,|\"Dm\"D^C DE|\"A7\"FD ED|^C2 A,2|\nA,=B, ^CA,|\"Dm\"D2 EF|\"A7\"ED ^CD|E4|\nA,=B, ^CA,|\"Dm\"D^C DE|\"A7\"FD E^C|\"Dm\"D4:|"
   },
   "80": {
    "tune_id": "78",
@@ -656,9 +656,9 @@
    "tune_id": "80",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Dminor",
+   "mode": "Gmajor",
    "dance": "Bourrée 3 temps",
-   "abc": "|:D2 G2 A2|c4 dc|=B2 A4|A=B c2 d2|~d2 cd c=B|A6:|\nA3 =B c2|A2 =B2 A2|~G2 F4|G3 A =BF|\n~A2 G4|A=BAG AB|A2 A=B c2|A2 =B2 A2|\n~G2 F4|D2 G2 A2|=B2 A4|G6||"
+   "abc": "|:D2 G2 A2|c4 dc|B2 A4|AB c2 d2|~d2 cd cB|A6:|\nA3 B c2|A2 B2 A2|~G2 =F4|G3 A B=F|\n~A2 G4|AB AG AB|A2 AB c2|A2 B2 A2|\n~G2 =F4|D2 G2 A2|B2 A4|G6||"
   },
   "83": {
    "tune_id": "81",
@@ -720,7 +720,7 @@
    "tune_id": "88",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Fmajor",
+   "mode": "Dminor",
    "dance": "Bourrée 3 temps",
    "abc": "|:\"Dm\"AA =BA ^GA|(3FAF D4|EF ED ^CD|ED EF E2|\nAA =BA ^GA|(3FAF D2 F2|\"A(7)\"E6-|E6:|\n|:\"A7\"AA ^GF ED|(3^CDC A,=B, CD|EF ED ED|(3^CDC A,4|\nAA ^GF ED|^C2 ED C_B,|A,2 _B,2 ^C2|\"Dm\"D2- [A,D]4:|"
   },
@@ -808,7 +808,7 @@
    "tune_id": "99",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Fmajor",
+   "mode": "Dminor",
    "dance": "Bourrée 3 temps",
    "abc": "|:\"Dm\"F3 E D2|\"A7\"^CD E2 DC|\"Dm\"DE FE FG|(3ABA GF D2|\nF3 E D2|\"A7\"^CD E2 DC|\"Dm\"DF ED E^C|1 \"Dm\"D2 D^C DE:|2 \"Dm\"D6||\n|:\"(A7)\"(3FAF A,=B, ^CD|ED ^C2 ED|^C2 ED C2|DE (3FAF ED|\n(3FAF A,=B, ^CD|ED ^C2 ED|^C2 ED C2|\"Dm\"D6:|"
   },
@@ -816,7 +816,7 @@
    "tune_id": "100",
    "meter": "2/4",
    "unit": "1/8",
-   "mode": "Gmajor",
+   "mode": "Eminor",
    "dance": "Rondeau",
    "abc": "E2- (3:2:2E2 E-|E4|E2- (3:2:2E2 E-|E4|\n|:\"Em\"(3:2:2B2 B (3ABLA|(3:2:2G2 E \"(G)\"(3:2:2LG2 A|(3:2:2B2 B (3ABLA|G2 E2:|\n\"D\"A2 GF|\"Em\"E>F G/F/G|\"D\"A2 GF|\"Em\"(3:2:2E2 F\"G\"G2|\n\"D\"A2 GF|\"Em\"E>F G/F/G|\"D\"A2 GF|E\"D\"D3||"
   },
@@ -968,7 +968,7 @@
    "tune_id": "118",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Fmajor",
+   "mode": "Dminor",
    "dance": "Valse",
    "abc": "|:\"Dm\"DE F2 DG|A6|A=B c3 d|A6|\nA=B {AB}A2 G2|\"F\"F3 E F2|G2 E2 C2|F4 E2|\n\"Dm\"DE F2 DG|A6|A=B c3 d|A6|\nA=B {AB}A2 G2|\"F\"F3 E F2|G2 E2 D2|\"C\"C6:|\n|:\"C\"C6|E3 C EC|E3 C EC|GE C3 E|\nG6|G3 F E2|G2 DC DE|\"G7\"D2 D=B, DE|\nD2 DC DE|\"C\"C6:|"
   },
@@ -1168,7 +1168,7 @@
    "tune_id": "141",
    "meter": "4/4",
    "unit": "1/8",
-   "mode": "Dmajor",
+   "mode": "Amixolydian",
    "dance": "Reel",
    "abc": "z4 z2 e2|:\"A\"a3 b a2 ee|\"D\"fefg fecd|\"A\"e3 f e2 a2|\"D\"fedf \"A\"e2 A2|\na3 b a2 ee|\"D\"fefg fecd|\"A\"edef ecAc|1 \"E7\"BABc \"A\"A2 e2:|2 \"E7\"BABc \"A\"A2 A2||\n|:\"A\"A3 c e2 ee|\"D\"fedf \"A\"e2 ef|ecAc \"E7\"BA^GA|[M:2/4] B2 cB|\n[M:4/4] \"A\"A2 Ac e2 ee|\"D\"fedf \"A\"e2 ef|1 ecAc \"E7\"BA^GB|[M:2/4] \"A\"A2 A2:|2 [M:4/4] ecAc \"E7\"BABc|[M:2/4] \"A\"AB cA||\n|:[M:4/4] \"E7\"B3 c dcBd|\"A\"cece ABcA|\"E7\"BABc dcBd|\"A\"cA (3AAA ABcA|\n\"E7\"B3 c dcBd|\"A\"cece ABcA|\"E7\"BABc dcBd|1 \"A\"cA (3AAA ABcA:|2 \"A\"cA (3AAA A2 z2||\n|:\"A\"efed c2 eA|\"D\"fA^gA \"A\"a3 f|efed c2 ec|\"E7\"BABc AB (3BBB|\n\"A\"efed c2 eA|\"D\"fA^gA \"A\"a3 f|efed c2 ec|1 \"E7\"BABc \"A\"AAAA:|2 \"E7\"BABc \"A\"A2 z2||"
   },
@@ -1218,7 +1218,7 @@
    "unit": "1/8",
    "mode": "Aminor",
    "dance": "Arin arin",
-   "abc": "z2 z E|:\"Am\"A2 ^GB|A=GFE|\"Dm\"D^CDE|\"E7\"=CB,A,E|\n\"Am\"A2 ^GB|A=GFE|\"Dm\"D^CD_E|\"E7\"=E3 E:|\n|:O\"Am\"A2 AA|^GABG|A2 AB|c2 c2|\n\"Dm\"d2 dc|BcdB|\"C\"c2 cd|edce|\n\"Dm\"f/f/f fe|defd|\"C\"e/e/e ed|cdec|\n\"E7\"d/d/d dc|BcdB|1 \"Am\"A4-|A4:|2 \"Am\"A/A/A ce|\"FIN\"a2 z2||\n|:\"F\"AAFA|\"E7\"B2 B2|edcB|\"F\"c2 c2|\nccAc|\"E7\"B2 B2|\"Am\"edcB|A4O:|"
+   "abc": "z2 z E|:\"Am\"A2 ^GB|A=G FE|\"Dm\"D^C DE|\"E7\"=CB, A,E|\n\"Am\"A2 ^GB|A=G FE|\"Dm\"D^C D_E|\"E7\"=E3 E:|\n|:O\"Am\"A2 AA|^GA BG|A2 AB|c2 c2|\n\"Dm\"d2 dc|Bc dB|\"C\"c2 cd|ed ce|\n\"Dm\"f/f/f fe|de fd|\"C\"e/e/e ed|cd ec|\n\"E7\"d/d/d dc|Bc dB|1 \"Am\"A4-|A4:|2 \"Am\"A/A/A ce|\"FIN\"a2 z2||\n|:\"F\"AA FA|\"E7\"B2 B2|ed cB|\"F\"c2 c2|\ncc Ac|\"E7\"B2 B2|\"Am\"ed cB|A4O:|"
   },
   "153": {
    "tune_id": "148",
@@ -1226,7 +1226,7 @@
    "unit": "1/8",
    "mode": "Gmajor",
    "dance": "Saut",
-   "abc": "GB dd/e/|\"D7\"d/c/B/A/ \"G\"G2|:\"G\"GB d2|d/e/d/c/ BA|GA/B/ \"C\"cc|c/d/c/B/ \"D7\"A2:|\n|:\"G\"GB dd/e/|dc BA/B/|\"C\"cB AB/A/|\"G\"GABA|GB dd/e/|\"D7\"d/c/B/A/ \"G\"G2:|\n|:d/c/B/A/ BG|d/c/B/A/ GB/d/|.g.g .g2|GB dd/e/|\"D7\"d/c/B/A/ \"G\"G2:|\n|:[M:6/8] \"D7\"cBc ABc|ded e3/2d3/2|cBc ABc|1 ded c3:|2 ded c d2||\n|:\"D7\"dcB A d2|dcB ABG|A3 \"G\"B3|GBc ded|1 \"D7\"cBA \"G\"G d2:|2 \"D7\"cBA \"G\"G3||\n|:[M:2/4] G/F/G/A/ BA|GFGD|G/F/G/A/ BA|GFGB|\"D7\"A/G/F/A/ \"G\"G2:|\n|:\"C\"cc c2|\"D7\"B/A/B/c/ e2|\"G\"d>d dg|\"D7\"fe \"G\"dB|\nd/e/d/e/ dB|d/e/d/e/ d2|G/F/G/A/ BA|1 GFGB|\"D7\"A/G/F/A/ \"G\"G2:|2 GFGd|\"D7\"d/d/e/f/ \"G\"g2||"
+   "abc": "GB dd/e/|\"D7\"d/c/B/A/ \"G\"G2|:\"G\"GB d2|d/e/d/c/ BA|GA/B/ \"C\"cc|c/d/c/B/ \"D7\"A2:|\n|:\"G\"GB dd/e/|dc BA/B/|\"C\"cB AB/A/|\"G\"GA BA|GB dd/e/|\"D7\"d/c/B/A/ \"G\"G2:|\n|:d/c/B/A/ BG|d/c/B/A/ GB/d/|.g.g .g2|GB dd/e/|\"D7\"d/c/B/A/ \"G\"G2:|\n|:[M:6/8] \"D7\"cBc ABc|ded e3/2d3/2|cBc ABc|1 ded c3:|2 ded c d2||\n|:\"D7\"dcB A d2|dcB ABG|A3 \"G\"B3|GBc ded|1 \"D7\"cBA \"G\"G d2:|2 \"D7\"cBA \"G\"G3||\n|:[M:2/4] G/F/G/A/ BA|GF GD|G/F/G/A/ BA|GF GB|\"D7\"A/G/F/A/ \"G\"G2:|\n|:\"C\"cc c2|\"D7\"B/A/B/c/ e2|\"G\"d>d dg|\"D7\"fe \"G\"dB|\nd/e/d/e/ dB|d/e/d/e/ d2|G/F/G/A/ BA|1 GF GB|\"D7\"A/G/F/A/ \"G\"G2:|2 GF Gd|\"D7\"d/d/e/f/ \"G\"g2||"
   },
   "154": {
    "tune_id": "149",
@@ -1320,7 +1320,7 @@
    "tune_id": "160",
    "meter": "2/4",
    "unit": "1/8",
-   "mode": "Cmajor",
+   "mode": "Gmixolydian",
    "dance": "Scottish",
    "abc": "|:G3 d-|d2 de|fg ef|de c2|\nB2 Bd|cB AG|A2 A2|1 \"G\"G2 G2|d4:|2 A2 A2||\n|:d3 e|c2 cd|B2 Bd|cB AG|\nA2 A2|GAF2|FG A_B|cd cA|\n_B2 BG|_A2 A2|G4|1 GF ED:|2 G2 d2||"
   },
@@ -1330,7 +1330,7 @@
    "unit": "1/8",
    "mode": "Aminor",
    "dance": "Boléro",
-   "abc": "z4 z E|\"Am\"AA/^G/ AA/B/ \"E7\"c/B/c/A/|\"Am\"EE/^D/ E=D/E/ \"Dm\"F/E/F/D/|\"Am\"EE/F/ E (3A/B/A/\"E7\"^GA|\n|:\"Am\"AA/B/ c/B/c/d/ \"E7\"eE|\"Am\"AA/B/ c/B/c/d/ \"E7\"eE|\"Am\"A>c\"E7\"B>c B>c|\"Am\"A3 A\"G7\"GF|\n\"C\"EE/F/ GE/F/ G/A/B/c/|\"G7\"c B2 F GF|DD/E/ FF/A/ GF|\"C\"G E2 c dc|\n\"E7\"B/A/^G/A/ B>d cB|\"Am\"A3 c dc|\"E7\"B/A/^G/A/ B>d cB|\"Am\"A>A\"A7\"B^c de|\n\"Dm\"g f2 f ed|\"Am\"cA/B/ cA\"E7\"B^G:|\"Am\"A2 A2 z2||"
+   "abc": "z4 z E|\"Am\"AA/^G/ AA/B/ \"E7\"c/B/c/A/|\"Am\"EE/^D/ E=D/E/ \"Dm\"F/E/F/D/|\"Am\"EE/F/ E(3A/B/A/ \"E7\"^GA|\n|:\"Am\"AA/B/ c/B/c/d/ \"E7\"eE|\"Am\"AA/B/ c/B/c/d/ \"E7\"eE|\"Am\"A>c \"E7\"B>c B>c|\"Am\"A3 A \"G7\"GF|\n\"C\"EE/F/ GE/F/ G/A/B/c/|\"G7\"c B2 F GF|DD/E/ FF/A/ GF|\"C\"G E2 c dc|\n\"E7\"B/A/^G/A/ B>d cB|\"Am\"A3 c dc|\"E7\"B/A/^G/A/ B>d cB|\"Am\"A>A \"A7\"B^c de|\n\"Dm\"g f2 f ed|\"Am\"cA/B/ cA \"E7\"B^G:|\"Am\"A2 A2 z2||"
   },
   "167": {
    "tune_id": "162",
@@ -1522,7 +1522,7 @@
    "unit": "1/8",
    "mode": "Cmajor",
    "dance": "Autre",
-   "abc": "\"G7\"GA Bd|\"C\"c2 G2|EG EC|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|C2 z2|\n|:S \"G7\"GA Bd|\"C\"c2 G2|EG EC|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|C2 z2|\n\"G7\"GA Bd|\"C\"c2 G2|EG EC|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|C2 CD|\n|:\"C\"E2 EC|\"F\"F4|\"C\"E2 EG|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|1 C2 CD:|2 C2 (3GAB||\n|:\"C\"c2 cA|\"Bb\"_B2 BG|\"F\"A2 AF|\"C\"G2 c2|\nEG EC|\"G7\"DF DB,|\"C\"C2 CC|1 C2 (3GAB:|2 C2 z2||\n|:\"F\"C2 \"C\"G2|G2 \"F\"A2|F2 \"C\"G2|E2 \"F\"A2|\nF2 \"C\"G2|E2 \"F\"A2|F2 \"C\"G2|E4|\n\"F\"F3 G|1 AG FE|\"Bb\"DC DE|\"C\"C2 z2:|2 A2 c2|AF\"C7\"GE|\"F\"F2 z2||\n|:\"C\"GE \"G7\"FD|\"C\"E2 C2|GE \"G7\"FD|\"C\"E2 G2|z4|z4S:|\n\"C\"G2 G2|\"F\"A2 c2|\"G7\"B2 d2|\"C\"Hc4||"
+   "abc": "\"G7\"GA Bd|\"C\"c2 G2|EG EC|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|C2 z2|\n|:S \"G7\"GA Bd|\"C\"c2 G2|EG EC|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|C2 z2|\n\"G7\"GA Bd|\"C\"c2 G2|EG EC|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|C2 CD|\n|:\"C\"E2 EC|\"F\"F4|\"C\"E2 EG|\"F\"F4|\n\"C\"EG EC|\"G7\"DF DB,|\"C\"C2 CC|1 C2 CD:|2 C2 (3GAB||\n|:\"C\"c2 cA|\"Bb\"_B2 BG|\"F\"A2 AF|\"C\"G2 c2|\nEG EC|\"G7\"DF DB,|\"C\"C2 CC|1 C2 (3GAB:|2 C2 z2||\n|:\"F\"C2 \"C\"G2|G2 \"F\"A2|F2 \"C\"G2|E2 \"F\"A2|\nF2 \"C\"G2|E2 \"F\"A2|F2 \"C\"G2|E4|\n\"F\"F3 G|1 AG FE|\"Bb\"DC DE|\"C\"C2 z2:|2 A2 c2|AF \"C7\"GE|\"F\"F2 z2||\n|:\"C\"GE \"G7\"FD|\"C\"E2 C2|GE \"G7\"FD|\"C\"E2 G2|z4|z4S:|\n\"C\"G2 G2|\"F\"A2 c2|\"G7\"B2 d2|\"C\"Hc4||"
   },
   "191": {
    "tune_id": "186",
@@ -1530,7 +1530,7 @@
    "unit": "1/8",
    "mode": "Gmajor",
    "dance": "Autre",
-   "abc": "E2 FE|D G2 G|FGA c|c2 B2|\nE2 FE|D G2 G|FG AF|G4|\n|:[K:Fmaj]\"G\"GD \"G7\"DG/F/|\"C\"ED \"F\"CA|\"F\"FD \"C\"Cc|\"Bb\"B\"C7\"A/G/\"F\"F2|\n\"G\"GD \"G7\"DG/F/|\"C\"ED \"F\"CA|\"F\"FD \"C7\"CD/E/|\"F\"FF\"F\"F2:|\n|:\"Bb\"B2 B>B|\"F\"BA A>c|\"C7\"cB GE|\"F\"GF F2|\n\"Bb\"B2 B>B|\"F\"BA A>c|\"C7\"cB GE|1 \"F\"F2 z2:|2 \"F\"F2 z2||\n|:\"C7\"C2 BB|\"F\"BA c>c|\"C7\"cB GE|\"F\"GF FE/D/|\n\"C7\"C2 BB|\"F\"BA c>c|\"C7\"cB GE|1 \"F\"F3 E/D/:|2 \"F\"F4||"
+   "abc": "E2 FE|D G2 G|FG Ac|c2 B2|\nE2 FE|D G2 G|FG AF|G4|\n|:[K:Fmaj]\"G\"GD \"G7\"DG/F/|\"C\"ED \"F\"CA|\"F\"FD \"C\"Cc|\"Bb\"B\"C7\"A/G/\"F\"F2|\n\"G\"GD \"G7\"DG/F/|\"C\"ED \"F\"CA|\"F\"FD \"C7\"CD/E/|\"F\"FF\"F\"F2:|\n|:\"Bb\"B2 B>B|\"F\"BA A>c|\"C7\"cB GE|\"F\"GF F2|\n\"Bb\"B2 B>B|\"F\"BA A>c|\"C7\"cB GE|1 \"F\"F2 z2:|2 \"F\"F2 z2||\n|:\"C7\"C2 BB|\"F\"BA c>c|\"C7\"cB GE|\"F\"GF FE/D/|\n\"C7\"C2 BB|\"F\"BA c>c|\"C7\"cB GE|1 \"F\"F3 E/D/:|2 \"F\"F4||"
   },
   "192": {
    "tune_id": "187",
@@ -1552,7 +1552,7 @@
    "tune_id": "189",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Gmajor",
+   "mode": "Adorian",
    "dance": "Bourrée 3 temps",
    "abc": "z4 A2||A2 GA GF|E2 FG A2|BA GA GF|G4 E2|\nA2 GA GF|E2 FG A2|BA GA GF|G6||\nE2 F2 GF|E2 F2 GF|E2 F3 G|A2 GA Bc|\nB4 A2|E4 A2|G6-|G4 EF|\n|:GA GF E2|A2 GA GF|E4 EF|GA GF E2|\nA2 GA BA|1 G4 EF:|2 G4 A2||"
   },
@@ -1568,9 +1568,9 @@
    "tune_id": "191",
    "meter": "3/4",
    "unit": "1/8",
-   "mode": "Dminor",
+   "mode": "Gmajor",
    "dance": "Bourrée 3 temps",
-   "abc": "|:\"F\"F4 F2|\"G\"E2 D4|\"G7\"DE F2 EF|\"C\"G3 A G2|\n\"F\"F4 F2|\"G\"E2 D4|\"G7\"DE F2 EF|\"C\"G6:|\n|:\"F\"F4 F2|\"G\"E2 D4|\"G7\"DE D2 =B,2|\"C\"C2 =B,D EF|\n\"F\"F4 F2|\"G\"E2 D4|\"G7\"DE D2 =B,2|\"C\"C2 D2 E2:|"
+   "abc": "|:\"F\"=F4 F2|\"G\"E2 D4|\"G7\"DE =F2 EF|\"C\"G3 A G2|\n\"F\"=F4 F2|\"G\"E2 D4|\"G7\"DE =F2 EF|\"C\"G6:|\n|:\"F\"=F4 F2|\"G\"E2 D4|\"G7\"DE D2 B,2|\"C\"C2 B,D E=F|\n\"F\"=F4 F2|\"G\"E2 D4|\"G7\"DE D2 B,2|\"C\"C2 D2 E2:|"
   },
   "197": {
    "tune_id": "192",
@@ -1594,7 +1594,7 @@
    "unit": "1/8",
    "mode": "Dminor",
    "dance": "Fandango",
-   "abc": "\"Dm\"[DFA]3 [DFA] [DFA]2|[DFA]2 DE FG|:\"Dm\"A2 DE FG|A2 DE FG|\"F\"A3 A A2|z2 B2 A2|\n\"Bb\"D2 DE F2|DE F2 D2|\"C\"ECFC G2|z2 DE FG|\n\"Dm\"A2 DE FG|A2 DE FG|\"F\"A3 A A2|z2 B2 A2|\n\"Bb\"D2 DE F2|\"C\"E2 F2 G2|\"F\"[CF]6|1 z2 DE FG:|2 z2 F2 G2||\n|:\"F\"A2 c2 A2-|A2 F2 G2|A2 c2 A2-|A2 F2 E2|\n\"Bb\"D2 DE F2|DE F2 D2|\"C\"ECFC G2-|G2 F2 G2|\n\"F\"A2 c2 A2-|A2 F2 G2|A2 c2 A2-|A2 F2 E2|\n\"Bb\"D2 DE F2|\"C\"E2 F2 G2|\"F\"[CF]6|1 z2 F2 G2:|2 z2 DE FG||\n|:\"Dm\"AFD AFD|AFD AFD|\"Bb\"BFD BFD|BFD BFD|\n\"F\"FCA, FCA,|FCA, FCA,|\"C\"GEC GEC|G2 F2 G2|\n\"Dm\"AFD AFD|AFD AFD|\"Bb\"BFD BFD|BFD BFD|\n\"F\"FCA, FCA,|\"C\"GEC GEC|\"Dm\"F3 F F2-|F2 F2 G2:|\n\"Dm\"A2 AA AG|F2 FF FE|\"Bb\"D3 D D2-|D2 E2 F2|\n\"C\"G3 G G2-|G2 A2 B2|\"F\"A2 ~G2 F2|\"C\"G2 F2 G2|\n\"Dm\"A2 AA AG|F2 FF FE|\"Bb\"D3 D D2-|D2 E2 F2|\n\"C\"G3 G G2-|G2 F2 E2|\"Dm\"D6-|D2 DE FG||"
+   "abc": "\"Dm\"[DFA]3 [DFA] [DFA]2|[DFA]2 DE FG|:\"Dm\"A2 DE FG|A2 DE FG|\"F\"A3 A A2|z2 B2 A2|\n\"Bb\"D2 DE F2|DE F2 D2|\"C\"EC FC G2|z2 DE FG|\n\"Dm\"A2 DE FG|A2 DE FG|\"F\"A3 A A2|z2 B2 A2|\n\"Bb\"D2 DE F2|\"C\"E2 F2 G2|\"F\"[CF]6|1 z2 DE FG:|2 z2 F2 G2||\n|:\"F\"A2 c2 A2-|A2 F2 G2|A2 c2 A2-|A2 F2 E2|\n\"Bb\"D2 DE F2|DE F2 D2|\"C\"EC FC G2-|G2 F2 G2|\n\"F\"A2 c2 A2-|A2 F2 G2|A2 c2 A2-|A2 F2 E2|\n\"Bb\"D2 DE F2|\"C\"E2 F2 G2|\"F\"[CF]6|1 z2 F2 G2:|2 z2 DE FG||\n|:\"Dm\"AFD AFD|AFD AFD|\"Bb\"BFD BFD|BFD BFD|\n\"F\"FCA, FCA,|FCA, FCA,|\"C\"GEC GEC|G2 F2 G2|\n\"Dm\"AFD AFD|AFD AFD|\"Bb\"BFD BFD|BFD BFD|\n\"F\"FCA, FCA,|\"C\"GEC GEC|\"Dm\"F3 F F2-|F2 F2 G2:|\n\"Dm\"A2 AA AG|F2 FF FE|\"Bb\"D3 D D2-|D2 E2 F2|\n\"C\"G3 G G2-|G2 A2 B2|\"F\"A2 ~G2 F2|\"C\"G2 F2 G2|\n\"Dm\"A2 AA AG|F2 FF FE|\"Bb\"D3 D D2-|D2 E2 F2|\n\"C\"G3 G G2-|G2 F2 E2|\"Dm\"D6-|D2 DE FG||"
   },
   "200": {
    "tune_id": "195",
@@ -1658,7 +1658,7 @@
    "unit": "1/8",
    "mode": "Aminor",
    "dance": "Fandango",
-   "abc": "|:e2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|e2 d2 c2|B2 c2 d2|\ne2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|c2 d2 B2|A6:|\n|:d6|c6|B3 dcB|A2 B2 c2|\nd6|c6|B3 dcB|A2 B2 c2:|\ne2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|e2 d2 c2|B2 c2 d2|\ne2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|c2 d2 B2|A6|\n|:[K:Dmaj] f4 d2|f2 g2 a2|g3 f e2-|e2 f2 g2|\na3 g f2-|f2 g2 a2|g2 e2 g2|f2 e2 d2|\nf4 d2|f2 g2 a2|b3 a g2-|g2 a2 b2|\na2 g2 f2|g4 a2|f6-|f6:|\n|:[K:Cmaj] e3 e e2|e2 d2 e2|^f2 e2 f2|g2 ^f2 g2|\na2 g^f e2|g2 ^fe d2|^f2 ed B2|c4 d2|\ne3 e e2|e2 d2 e2|^f2 e2 f2|g2 ^f2 g2|\na2 g^f e2|g2 ^fe d2|c2 B2 G2|1 A4 d2:|2 A4 e2||"
+   "abc": "|:e2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|e2 d2 c2|B2 c2 d2|\ne2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|c2 d2 B2|A6:|\n|:d6|c6|B3 d cB|A2 B2 c2|\nd6|c6|B3 d cB|A2 B2 c2:|\ne2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|e2 d2 c2|B2 c2 d2|\ne2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|\n^f2 e2 d2|e4 e2|c2 d2 B2|A6|\n|:[K:Dmaj] f4 d2|f2 g2 a2|g3 f e2-|e2 f2 g2|\na3 g f2-|f2 g2 a2|g2 e2 g2|f2 e2 d2|\nf4 d2|f2 g2 a2|b3 a g2-|g2 a2 b2|\na2 g2 f2|g4 a2|f6-|f6:|\n|:[K:Cmaj] e3 e e2|e2 d2 e2|^f2 e2 f2|g2 ^f2 g2|\na2 g^f e2|g2 ^fe d2|^f2 ed B2|c4 d2|\ne3 e e2|e2 d2 e2|^f2 e2 f2|g2 ^f2 g2|\na2 g^f e2|g2 ^fe d2|c2 B2 G2|1 A4 d2:|2 A4 e2||"
   }
  },
  "aliases": {

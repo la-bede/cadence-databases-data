@@ -39,10 +39,10 @@ C2 DE F2|GA G2 GA|GF G2 A2|G2 FG FE|
 DC DE F2|GA G2 GA|GF G2 A2|G2 FG FE|DC D2 F2||
 |:E2 D2 C2|_B,2 G,4|G,3 A, _B,2|C2 DE F2|
 DE D2 C2|_B,2 G,4|G,3 A, _B,2[1 C_B, C2 D2:||2 CD C_B, CD||","2020-08-13 00:00:00","La Bède",
-5,6,"Bourrée à Chastagnol","Bourrée 3 temps",3/4,Fmajor,"""^fa""F2 GA B2S||cd c2 cd|cB c2 d2|c2 Bc BA|GFGA B2|
-cd c2 cd|cB c2 d2|c2 Bc BA|GFGA B2|
+5,6,"Bourrée à Chastagnol","Bourrée 3 temps",3/4,Fmajor,"""^fa""F2 GA B2S||cd c2 cd|cB c2 d2|c2 Bc BA|GF GA B2|
+cd c2 cd|cB c2 d2|c2 Bc BA|GF GA B2|
 |:A2 G2 F2||""^do""~_E2 C4|C3 D _E2|""^fa""F2 GA B2|GA G2 F2|
-""^do""~_E2 C4|C3 D _E2|1 ""^fa""F4 G2:|2 ""^fa""FGF_E FG||","2022-06-28 00:00:00","La Bède",
+""^do""~_E2 C4|C3 D _E2|1 ""^fa""F4 G2:|2 ""^fa""FG F_E FG||","2022-06-28 00:00:00","La Bède",
 6,7,"Antigua jota segoviana",Jota,3/4,Dminor,"""Dm""df ed fe|df ed fe|(3ded- dc B2-|B4 z B|
 ""Eb""_e6-|e2 dc BA|""Gm""(3BcB- BA G2-|G4 z G|
 ""Dm""A6-|G2 (3GAG FG|(3ABA- AF D2-|D4 z2|
@@ -73,12 +73,12 @@ f3 (3f/e/d/ (3efe|d6-|d2 z d g2-|""Gm""g2 fe fd|
 ""Dm""D6-|D2 z d g2-|""Gm""g2 fe fd|""A7""(3efe- e^c A2|
 ""Gm""(3BcB- B2 AG|""Dm""(3ABA- A2 GF|D2 (3FGF FE||
 D3 F AF|DF AF AF|""Gm""G3 B A-B|""A7""G-A F-G E-F|
-""Dm""D3 F AF|DF AF AF|""_sol""(3AGF""_sol""GA""_ré""(3GFE|""_ré""FG""_la""(3FED""_la""EF|""Dm""D6-|D2""^D.C.""z4||
+""Dm""D3 F AF|DF AF AF|""_sol""(3AGF ""_sol""GA ""_ré""(3GFE|""_ré""FG ""_la""(3FED ""_la""EF|""Dm""D6-|D2""^D.C.""z4||
 O D6-|D2 z2 GB|""Gm""GB GB GB|GB GB GB|
 ""Dm""FA FA FA|FA FA FA|""A7""(3FED E4-|E2 {F}EF ED|
-""Dm""D6-|D2 z2 de|""Dm""(3fgf ef""Gm""(3gag|fg""A7""(3aba af|
-""Dm""(3fed""A7""(3efe d2-|""Dm""d6-|d2 z4||","2020-08-23 00:00:00","La Bède",
-7,8,"La grelotine vrodée","Bourrée 3 temps",3/4,Fmajor,"z4 D2|:G2 FE D2|~E2 D3 A,|B,A, B,C D2|EF G2 EF|
+""Dm""D6-|D2 z2 de|""Dm""(3fgf ef ""Gm""(3gag|fg ""A7""(3aba af|
+""Dm""(3fed ""A7""(3efe d2-|""Dm""d6-|d2 z4||","2020-08-23 00:00:00","La Bède",
+7,8,"La grelotine vrodée","Bourrée 3 temps",3/4,Gdorian,"z4 D2|:G2 FE D2|~E2 D3 A,|B,A, B,C D2|EF G2 EF|
 G2 FE D2|~E2 D3 A,|B,A, B,C D2|1 ED C2 D2:|2 ED C4||
 |:B,A, B,C D2|ED C2 EF|GF ED FE|DC B,C A,2|
 B,A, B,C D2|ED C2 EF|GF ED FE|1 D4 A,2:|2 D4 D2||","2020-12-24 00:00:00","La Bède","Jean-François Vrod"
@@ -115,13 +115,13 @@ F3 B/B/|BA GF|""C""A2 G2-|G E2 F|
 G3 c/c/|cB dc|""F""A3 A/A/|Ac BA|
 ""G7""GB AG|1 GB GB|""C""[EG]4-|[EG] E2 F:|2 Gd dd|""C""Hc4||","2020-12-25 00:00:00","La Bède",
 11,12,"Polka à Mouret",Polka,2/4,Dminor,"|:""Dm""D3 E|F2 ED|""A7""^C2 D2|E4|
-F2 D2|^C2 D2|EFED|^C2 A,2|
+F2 D2|^C2 D2|EF ED|^C2 A,2|
 ""Dm""D3 E|F2 ED|""A7""^C2 D2|E4|
-F2 D2|^C2 D2|EFE^C|1 ""Dm""D4:|2 ""Dm""D2 A,2||
+F2 D2|^C2 D2|EF E^C|1 ""Dm""D4:|2 ""Dm""D2 A,2||
 |:D3 E|F2 ED|^C2 D2|E2 A=B|
-""A7""A3 G|F2 ED|^CDED|^C2 A,2|
+""A7""A3 G|F2 ED|^CD ED|^C2 A,2|
 ""Gm""D3 E|F2 ED|^C2 D2|E2 A=B|
-""A7""A3 G|F2 ED|^CDEC|""Dm""D2 A,2:|","2020-12-25 00:00:00","La Bède",
+""A7""A3 G|F2 ED|^CD EC|""Dm""D2 A,2:|","2020-12-25 00:00:00","La Bède",
 12,13,"Lo pantelon",Saut,2/4,Fmajor,"|:""F""C2 C2|F2 EF|""C7""G2 FG|""F""A2 G2|
 C2 C2|GA GF|""C7""G2 AG|""F""F4:|
 |:A2 FG|A2 FG|A2 B2|""C7""G4|
@@ -132,24 +132,24 @@ A2 FG|A2 FG|A2 B2|""C7""G4|
 c2 f2|c3 B|""C7""A2 G2|""F""F4:|
 |:A2 G2|F4|A2 G2|F4|
 A2 B2|c2 B2|""C7""A2 G2|""F""F4:|","2020-12-25 00:00:00","La Bède",
-14,15,"Los sèt sauts",Saut,2/4,Fmajor,"|:""F""c2 cB|A2 A2|""C7""GABG|""F""A2 F2|
-c2 cB|A2 A2|""C7""GABG|""F""F4:|
-|:""C7""G G2 G-|G4|cBAG|""F""A2 F2|
-""C7""G G2 G-|G4|cBAG|""F""F4:|c4|""etc..."" A4|","2020-12-25 00:00:00","La Bède",
+14,15,"Los sèt sauts",Saut,2/4,Fmajor,"|:""F""c2 cB|A2 A2|""C7""GA BG|""F""A2 F2|
+c2 cB|A2 A2|""C7""GA BG|""F""F4:|
+|:""C7""G G2 G-|G4|cB AG|""F""A2 F2|
+""C7""G G2 G-|G4|cB AG|""F""F4:|c4|""etc..."" A4|","2020-12-25 00:00:00","La Bède",
 15,16,"Mazurka à Rigal",Mazurka,3/4,Aminor,"z2 z E Ac|:""Am""e2 ^de ^fe|c3 e ^fe|""E7""BA Bc dB|c2 B2 Ac|
 ""Am""e2 ^de ^fe|c3 e ^fe|""E7""BA Bd Bc|1 ""Am""A3 E Ac:|2 ""Am""A3 E AB||
 |:c2 cd Bc|A3 B AG|""E7""^FE Bc dB|c2 B2 AB|
 ""Am""c3 d Bc|A3 B AG|""E7""^FE Bd Bc|1 ""Am""A3 E AB:|2 ""Am""A3 E Ac||","2020-12-25 00:00:00","La Bède",
-16,17,"Mazurka d'Alfred Mouret",Mazurka,3/4,Dminor,"z2 z E FE|:""Dm""A,2 D^C DE|FEDE FE|A,2 D^C DE|1 ""A7""D3 E FE:|2 ""A7""D3 A, DF||
-|:""Dm""A2 A=B AG|A2 =BA GF|""A7""EDEF GE|F2 E2 DE|
-""Dm""A2 A=B AG|A2 =BA GF|""A7""EDEG EF|1 ""Dm""D3 A, DF:|2 ""Dm""D3 E FE||","2020-12-25 00:00:00","La Bède",
-17,18,"Mazurka de l'Anglard",Mazurka,3/4,Aminor,"""^jouer quasi-6/8""z2 z A2 B|:""Am""e2 e^f ed|e4 dc|""E7""BABc dB|c2 B2 AB|
-""Am""e2 e^f ed|e4 dc|""E7""BABd Bc|1 ""Am""A3 A2 B:|2 ""Am""A3 B cB||
-EAA^G AB|cBAB cB|EAA^G AB|A3 B cB|
-EAA^G AB|cBAB cB|EAA^G AB|A3 A2 B||","2020-12-25 00:00:00","La Bède",
-18,19,"Mazurka du Cheix",Mazurka,3/4,Amixolydian,"z4 A2|:""A""e4 Ac|""G""B4 GB|""A""AGFE Ac|e4 Ac|
+16,17,"Mazurka d'Alfred Mouret",Mazurka,3/4,Dminor,"z2 z E FE|:""Dm""A,2 D^C DE|FE DE FE|A,2 D^C DE|1 ""A7""D3 E FE:|2 ""A7""D3 A, DF||
+|:""Dm""A2 A=B AG|A2 =BA GF|""A7""ED EF GE|F2 E2 DE|
+""Dm""A2 A=B AG|A2 =BA GF|""A7""ED EG EF|1 ""Dm""D3 A, DF:|2 ""Dm""D3 E FE||","2020-12-25 00:00:00","La Bède",
+17,18,"Mazurka de l'Anglard",Mazurka,3/4,Aminor,"""^jouer quasi-6/8""z2 z A2 B|:""Am""e2 e^f ed|e4 dc|""E7""BA Bc dB|c2 B2 AB|
+""Am""e2 e^f ed|e4 dc|""E7""BA Bd Bc|1 ""Am""A3 A2 B:|2 ""Am""A3 B cB||
+EA A^G AB|cB AB cB|EA A^G AB|A3 B cB|
+EA A^G AB|cB AB cB|EA A^G AB|A3 A2 B||","2020-12-25 00:00:00","La Bède",
+18,19,"Mazurka du Cheix",Mazurka,3/4,Amixolydian,"z4 A2|:""A""e4 Ac|""G""B4 GB|""A""AG FE Ac|e4 Ac|
 ""G""B4 GB|1 ""A""A4 A2:|2 ""A""A3 E AB||
-|:c2 cd BA|c2 cd BG|""G""B2 B2 GB|""A""AGF E AB|
+|:c2 cd BA|c2 cd BG|""G""B2 B2 GB|""A""AG FE AB|
 c2 cd BA|c2 cd BG|""G""B2 B2 GB|1 ""A""A3 E AB:|2 ""A""A4 E2||","2020-12-25 00:00:00","La Bède",
 19,20,Rondeau,Rondeau,6/8,Aminor,"|:""^Am (1ère fois) / G (2ème fois)""A,2 D D2 E|D2 C A,2 C|D2 D D2 E|C3 A,3:|
 |:""^Am (1ère fois) / G (2ème fois)""D2 E F2 E|D2 C A,3|D2 E F2 E|C3 D3:|","2020-12-26 00:00:00","La Bède",
@@ -157,19 +157,19 @@ c2 cd BA|c2 cd BG|""G""B2 B2 GB|1 ""A""A3 E AB:|2 ""A""A4 E2||","2020-12-25 00:0
 ""G""G2 D D2 C|B,2 A, G,2 A,|B,2 C D2 G,|""D""A,3""G""G,2 D||
 D2 B, C2 D|""C""E3""G""D2 D|D2 B, C2 D|""C""E3""G""D2 D|
 D2 B, C2 D|""C""E3""G""D2 D|D2 B, C2 D|""C""E3""G""D3:|","2020-12-26 00:00:00","La Bède",
-21,22,"Allons à la rivière","Bourrée 2 temps",2/4,Fminor,"""^INTRO""""Fm""cA GA|""C7""=E2 C2|""Fm""F>A""C7""G=E|""Fm""F2 z G|
+21,22,"Allons à la rivière","Bourrée 2 temps",2/4,Fminor,"""^INTRO""""Fm""cA GA|""C7""=E2 C2|""Fm""F>A ""C7""G=E|""Fm""F2 z G|
 |:""_Allons à la rivière""""Fm""F>G AB|""C7""c2 G2""_repartons aux bois, ladira""|c>A GA|GG/G/ GG|
 ""_Allons à la ri-""""Fm""F>G AB|""C7""""_vière""c2 G2|""_repartons aux bois""c>A GA|1 G3 G:|2 G3""_Et""c||
 |:""_changeons des pro-""""Fm""c>A GA|""_messes""""C7""=E2 C""_on""C|""_se retrouvera, ladira""""Fm""FA GA|""C7""GG/G/ G""_Et""c|
-""_changeons des pro-""""Fm""c>A GA|""_messes""""C7""=E2 C""_on se retrouvera""C|""Fm""FA""C7""G=E|""Fm""F2 z c:|","2020-12-26 00:00:00","La Bède",
+""_changeons des pro-""""Fm""c>A GA|""_messes""""C7""=E2 C""_on se retrouvera""C|""Fm""FA ""C7""G=E|""Fm""F2 z c:|","2020-12-26 00:00:00","La Bède",
 22,23,"Je mène les loups","Bourrée 2 temps",2/4,Fminor,"|:""_Je mène les loups, mène les loups laissez donc faire, je mène les loups, mène les loups loin de chez nous""""^C(m)""G>F GA|G>F GA|""^F(m)""F>G FE|F2 E2|
 ""^C(m)""G>F GA|G>F GA|""^F(m)""F>G FE|1 F4:|2 F3 F||
 |:""Fm""""_1er : Les blancs s'en vont le long de la rivière, les blancs s'en vont, les rouges resteront""""_2nd : Je n'irai pas au bord de la rivière, je n'irai pas, si mon ami n'y est pas""C3 F|""C7""=E3 C|""Fm""F>=E FG|A2 FF|
 C3 F|""C7""=E3 C|""Fm""F>G AG|1 F3 F:|2 F4||","2020-12-26 00:00:00","La Bède",
-23,24,Marrakech,"Bourrée 2 temps",2/4,Aminor,"|:""Am""e>d ef|afed|e>d ef|e2 A/B/c/d/|
-e>d ef|afed|e>d ef|1 e2 A2:|2 e2 z2||
-|:""G""d>c de|dcBd|""F""cAAB|cABc|
-""G""d>c de|dcBd|""F""cA""G""BG|""Am""A2 z2:|","2020-12-26 00:00:00","La Bède","Daniel Vacheresse"
+23,24,Marrakech,"Bourrée 2 temps",2/4,Aminor,"|:""Am""e>d ef|af ed|e>d ef|e2 A/B/c/d/|
+e>d ef|af ed|e>d ef|1 e2 A2:|2 e2 z2||
+|:""G""d>c de|dc Bd|""F""cA AB|cA Bc|
+""G""d>c de|dc Bd|""F""cA ""G""BG|""Am""A2 z2:|","2020-12-26 00:00:00","La Bède","Daniel Vacheresse"
 24,25,"Allez, bourrés","Bourrée 2 temps",2/4,Dminor,"|:""Dm""D>F EF|G_A GF|G_A/G/ FG|_A/G/F/G/ FE|
 D>F EF|G_A GF|G_A/G/ FB|A/B/A/G/ A/B/A/G/:|
 |:""Dm""D>A BA|cB/c/ Ac|""Gm""B/d/B/A/ GB|""A7""A/B/A/G/ EF/E/|
@@ -179,9 +179,9 @@ A>B cd|""G""B>B cB|""Am""A2""G""G2|1 ""Am""A2 Ac:|2 ""Am""A2 cd||
 ""C""e3 g|""G""d2 cB|""Am""A2 c/A/c|""G""cB cd|
 ""C""e3 g|""G""d2 cB|""Am""A2 c/A/c|""G""B2 cd|
 ""C""e3 g|""G""d2 cB|""Am""A2 c/A/c|""G""cB cd|
-""C""e3 e|""G""fedc|""Am""A2""G""G2|""Am""A2 Ac||","2020-12-26 00:00:00","La Bède",
+""C""e3 e|""G""fe dc|""Am""A2""G""G2|""Am""A2 Ac||","2020-12-26 00:00:00","La Bède",
 26,27,"La Marion plora","Bourrée 3 temps",3/4,Fminor,"z4""_La Marion plora""c2|:""Fm""c4 B2|A2""C7""G4|""_plora ben mai, son a-""BG A2 F2|=E2 F2 G2|
-""Fm""""_-mant la quita""c4 B2|A2""C7""G4|""_tornara jamai""BG A2 G2|1 ""Fm""F3 G""_La""AB:|[2 ""Fm""F4""_D'a-""C2||
+""Fm""""_-mant la quita""c4 B2|A2""C7""G4|""_tornara jamai""BG A2 G2|1 ""Fm""F3 G ""_La""AB:|[2 ""Fm""F4""_D'a-""C2||
 |:""_-qui n'es partit, en""F4 =E2|F2""C7""G4|""_emportant la bela, e""BG A2 F2|=E2 C=D EC|
 ""Fm""""_sus lo camin li""F4 =E2|F2""C7""G4|""_canta una canson""BG A2 G2|1 ""Fm""F4""_D'a-""C2:|2 ""Fm""F3 G AB||","2020-12-26 00:00:00","La Bède",
 27,28,"Fai anar ton violon","Bourrée 3 temps",3/4,Fminor,"|:""_Fai anar pichona""""Fm""c4 B2|""^(C7)""cB A2 G2|""_Fai anar ton violon""""Fm""c4 B2|""^(C7)""c2 B2 A2|""C7""G6:|
@@ -202,10 +202,10 @@ A>B cd|""G""B>B cB|""Am""A2""G""G2|1 ""Am""A2 Ac:|2 ""Am""A2 cd||
 32,33,"Se sabiatz","Bourrée 3 temps",3/4,Fmajor,"z2""_Se sa-""""_Me soi""A2 B2|:""_ma-""""_biatz""""F""c4""_-rida-""""_drolle-""d2|d2""_-tas""""_-da ai""c4|""_jamai vos maridariatz""""_perduda la libertat""""C7""B4 B2|""F""AB c2 A2|1 ""C7""G2""_Me soi""""_Se sa-""A2 B2:|2 G2""_Soi ven-""""_Resta-""A2 G2||
 |:""F""""_-gu soi vengu-""""_-riatz restariatz""F2""_restariatz""""_Soi vengu-""A2 G2|F4""_-da vieusa""""_soletas""E2|F2""C7""G4|""_gardariatz la libertat""""_l'ai tornada recobrar""B4 B2|
 AB c2 A2|1 G2""_Soi ven-""""_resta-""A2 G2:|2 G2""_Me soi""""_Se sa-""A2 B2||","2020-12-26 00:00:00","La Bède",
-33,34,"Crese d'ober plo rencountrat","Bourrée 3 temps",3/4,Dminor,"|:""Dm""FGFE FG|FE D4|FGFE FG|A=BAG FE|
-FGFE FG|FE D4|FGFE FG|""A7""A6:|
-|:""Dm""FGFE DC|=B,C A,4|B,CB,A, B,C|D2 EF G2|
-FGFE DC|=B,C A,4|B,CB,A, B,C|D6:|","2020-12-26 00:00:00","La Bède",
+33,34,"Crese d'ober plo rencountrat","Bourrée 3 temps",3/4,Dminor,"|:""Dm""FG FE FG|FE D4|FG FE FG|A=B AG FE|
+FG FE FG|FE D4|FG FE FG|""A7""A6:|
+|:""Dm""FG FE DC|=B,C A,4|B,C B,A, B,C|D2 EF G2|
+FG FE DC|=B,C A,4|B,C B,A, B,C|D6:|","2020-12-26 00:00:00","La Bède",
 34,35,"Ieu n'ai cinc soùs","Bourrée 3 temps",3/4,Fmajor,"z4""_Ieu""F2|:""C7""""_n'ai cinc sous""G2 c4|G4""_ma mia n'a que quatre""c2|Bc d2 c2|B2 G2""_Co-""A2|
 ""_-ssi farem""B2 c4|G4""_quand nos maridarèm""c2|Bc B2 A2|1 G4F2:|2 G4""_Ne""B2||
 |:""_cromparèm""A2 G4|""F""C4""_un topin un'escudèla""F2|""C7""EF G2 B2|""F""A2 G2""_Un""B2|
@@ -215,15 +215,15 @@ FGFE DC|=B,C A,4|B,CB,A, B,C|D6:|","2020-12-26 00:00:00","La Bède",
 ""_Crève de sèt voli ben de vin""c3 d c2|c2 Bc BA|1 G6:|2 G2 c3 B||
 G2 c3 B|G2 GA GF|E2 C4|C2 D2 E2|
 ""F""F2 GA GF|""C7""G2 c3 B|G2 c3 B|G2 GA GF|
-E2 C4|C2 D2 E2|""F""F2 GA""C7""GE|""F""F6||","2020-12-26 00:00:00","La Bède",
-36,37,"Porta chopina","Bourrée 3 temps",3/4,Fmajor,"|:""C7""c2 Bc BA|G2 c4|G2 AB c2|""^(F)""BAGA F2|
-""C7""c2 dc BA|G2 c4|GABG EG|""F""F6:|
-|:""F""F3 E F2|""C7""A2 G4|G2 AB c2|BAGA F2|
-""^F/(Dm)""F3 E F2|""^(Gm)""A2 G4|""C7""GABG EG|""F""F6:|","2020-12-26 00:00:00","La Bède",
+E2 C4|C2 D2 E2|""F""F2 GA ""C7""GE|""F""F6||","2020-12-26 00:00:00","La Bède",
+36,37,"Porta chopina","Bourrée 3 temps",3/4,Fmajor,"|:""C7""c2 Bc BA|G2 c4|G2 AB c2|""^(F)""BA GA F2|
+""C7""c2 dc BA|G2 c4|GA BG EG|""F""F6:|
+|:""F""F3 E F2|""C7""A2 G4|G2 AB c2|BA GA F2|
+""^F/(Dm)""F3 E F2|""^(Gm)""A2 G4|""C7""GA BG EG|""F""F6:|","2020-12-26 00:00:00","La Bède",
 37,38,"Cercle circassien","Cercle circassien",6/8,Fmajor,"|:""F""A3 A2 G|""C7""G2 A G2 F|""F""ABA AGF|""C7""GAG GFG|
 ""F""A3 A2 G|""C7""G2 A G2 F|""F""ABA ABc|""C7""G3 GAB:|
 |:""F""c2 d c2 A|cde""Bb""f2 c|""F""ABA AGF|""C""GAG GAB|
-""F""c2 d c2 A|cde""Bb""f2 c|""F""ABA""C7""GAG|1 ""F""F3""C7""GAB:|2 ""F""F3""C7""[EG]3||","2020-12-26 00:00:00","La Bède",
+""F""c2 d c2 A|cde""Bb""f2 c|""F""ABA ""C7""GAG|1 ""F""F3""C7""GAB:|2 ""F""F3""C7""[EG]3||","2020-12-26 00:00:00","La Bède",
 38,39,Zelda,"Cercle circassien",6/8,Aminor,"|:""Am""e2 A e2 A|fed""C""e3|edc""E7""B2 B|Bcd""Am""c2 A|
 e2 A e2 A|fed""C""e3|edc""E7""B2 B|dcB""Am""A3:|
 |:ABc E2 E|ABc""Dm""F2 F|ABc""E7""B2 B|dcB""Am""c2 G|
@@ -289,14 +289,14 @@ B2 GB|""F""A2 FA|""C7""G2 EG|""F""F4:|
 ""C7""cc cc|c4|dc BA|G4:|
 |:""F""c2 BA|""C7""G2 GA|B2 c2|""F""A2 F2|
 A2 GF|""C7""E2 EF|GA GE|""F""F4:|","2020-12-28 00:00:00","La Bède",
-48,49,"Mazurka d'après Alfred Rochon et Jean-Marie Tournadre",Mazurka,3/4,Fmajor,"z4 CC|:""F""F2 FG AF|A2 G2 GA|""C7""BAGF GA|A2 G2 CC|
-""F""F2 FG AF|A2 G2 GA|""C7""BAGF GE|""F""F4 CC:|
-|:c2 B2 GB|A2 F2 _EF|""Eb""GAGF _EF|G3 A BG|
+48,49,"Mazurka d'après Alfred Rochon et Jean-Marie Tournadre",Mazurka,3/4,Fmajor,"z4 CC|:""F""F2 FG AF|A2 G2 GA|""C7""BA GF GA|A2 G2 CC|
+""F""F2 FG AF|A2 G2 GA|""C7""BA GF GE|""F""F4 CC:|
+|:c2 B2 GB|A2 F2 _EF|""Eb""GA GF _EF|G3 A BG|
 ""F""c2 B2 GB|A2 F2 _EF|""Eb""G2 B2 AG|""F""F4 CC:|","2020-12-28 00:00:00","La Bède",
-49,50,"Mazurka d'après Alfred Rochon et Jean-Marie Tournadre",Mazurka,3/4,Fmajor,"z2 z2 GG|:""^sol-ré (basses)""""^(Gm)""G2 D2 _EF|G2 G2 cc|""^(C)""c3 G AB|""^sol-do""c4 GG|
+49,50,"Mazurka d'après Alfred Rochon et Jean-Marie Tournadre",Mazurka,3/4,Gdorian,"z2 z2 GG|:""^sol-ré (basses)""""^(Gm)""G2 D2 _EF|G2 G2 cc|""^(C)""c3 G AB|""^sol-do""c4 GG|
 ""^sol-ré""""^(Gm)""G2 D2 _EF|G2 G2 cc|""^(C)""c3 G AB|""^sol-do""c4 Ac||
-""F""AGAF GA|""Bb""B2 B2 GA|""Eb""GF_EF (3GAB|""F""c4 Ac|
-AGAF GA|""Eb""B2 B4|""Ab""_A3""Eb""G3|""Bb""F4 GG:|","2020-12-28 00:00:00","La Bède",
+""F""AG AF GA|""Bb""B2 B2 GA|""Eb""GF _EF (3GAB|""F""c4 Ac|
+AG AF GA|""Eb""B2 B4|""Ab""_A3""Eb""G3|""Bb""F4 GG:|","2020-12-28 00:00:00","La Bède",
 50,51,Matelòta,Saut,2/4,Fmajor,"""F""f2 ed|c2 B2|""C7""A2 G2|""F""F4|
 |:""F""f2 ed|c2 B2|A2 B2|c2 c2|
 f2 ed|c2 B2|""C7""A2 G2|""F""F4:|
@@ -305,13 +305,13 @@ EG GG|EG GG|EG GG|""F""A2 F2|
 FA AA|FA AA|FA AA|c8|
 f2 ed|c2 B2|""C7""A2 G2|""F""F4:|","2020-12-28 00:00:00","La Bède",
 51,52,"Sus la nosta trilha",Rondeau,2/4,Dminor,"|:""_Sus la nosta trilha""""Dm""AA GG|{=E} F_E D""_I a nau ausèths que'm criden""""_ueit, sèt, sheis, cinc, tres, dus, un""F|AA GG|{=E} F_E D2:|
-|:""_Tots los nau que'm criden mai""""^version 1 : Dm""""^version 2 : Dm / F / Bb / Dm / A7 / Dm""F>G""_ueit, sèt, sheis, cinc, tres, dus, solet""AB|AF A>""_Lo pic e lo tort e la""F|(3FFG (3ABA|1 ""_trida e lo merle""(3GF=E FD:|2 ""_trida e lo gai""(3GF_E D2||","2020-12-29 00:00:00","La Bède",
+|:""_Tots los nau que'm criden mai""""^version 1 : Dm""""^version 2 : Dm / F / Bb / Dm / A7 / Dm""F>G ""_ueit, sèt, sheis, cinc, tres, dus, solet""AB|AF A>""_Lo pic e lo tort e la""F|(3FFG (3ABA|1 ""_trida e lo merle""(3GF=E FD:|2 ""_trida e lo gai""(3GF_E D2||","2020-12-29 00:00:00","La Bède",
 52,53,"Rondeau d'après Henri Dauba",Rondeau,6/8,Gmajor,"|:""G""B2 G B2 d|dcB ""D7""AGA|""G""B2 G B2 d|dcB""D7""A3:|
 |:""G""B2 G A2 G|""D7""DEF ""G""GFG|B2 G A2 G|""D7""DEF""G""G3:|","2020-12-29 00:00:00","La Bède",
 52,54,"Rondeau d'après Henri Dauba",Rondeau,2/4,Cmajor,"|:""C""(3:2:2E2 C (3:2:2E2 G|(3GFE ""G7""(3DCD|""C""(3:2:2E2 C (3:2:2E2 G|(3GFE""G7""D2:|
 |:""C""(3:2:2E2 C (3:2:2D2 D|""G7""(3G,A,B, ""C""(3CB,C|(3:2:2E2 C (3:2:2D2 D|""G7""(3G,A,B,""C""C2:||","2022-12-24 00:00:00","La Bède",
 53,55,"Rondeau d'après Henri Dauba",Rondeau,6/8,Dmixolydian,"|:""D""D^FG A2 A|""G""dcB""D""A2 A|(4:6:4D/E/^F/G/ A2 A|1 ""G""d3""D""A3:|2 ""G""d3""D""(2:3:2AB||
-|:""C""c2 A""G""B2 G|""D""ABA""G""GAB|""C""c2 A""G""B2 G|1 ""D""~A3""G""GAB:|2 ""D""~A3""G""G3||","2020-12-29 00:00:00","La Bède",
+|:""C""c2 A""G""B2 G|""D""ABA ""G""GAB|""C""c2 A""G""B2 G|1 ""D""~A3""G""GAB:|2 ""D""~A3""G""G3||","2020-12-29 00:00:00","La Bède",
 54,56,"Rondeau d'après Henri Dauba",Rondeau,6/8,Cmajor,"|:""^quasi égal (2/4...)""""C""C2 G G2 G|""Gm""(4:6:4F/G/F/E/ D2 F|""C""(4:6:4E/F/E/D/""^do""C2""^sol""B,|
 ""C""C2 G G2 G|""Gm""(4:6:4F/G/F/E/ D2 F|""C""(4:6:4E/F/E/D/ C3:|
 |:""C""C3""_quasi égal""B,2 C|""Gm""D2 C D2 G|""Dm""F2 E D2 E|
@@ -422,7 +422,7 @@ G2 A2 B2|""F""c6|""C7""B2 A2 G2|""F""C6|
 F2 E2 F2|""C7""G6|""Bb""B2 A2 F2|""C7""G6-|G6|
 G2 A2 B2|""F""c6|""C7""B2 A2 G2|""F""C6|
 F2 E2 F2|""C7""G6|B2 G2 A2|""F""F6-|F6||","2021-08-08 00:00:00","La Bède",
-61,63,"Bourrée à Ribeyrolle","Bourrée 3 temps",3/4,Fmajor,"|:""A7""EFG EFG|""Dm""AG FE D2|""A7""EFG EFG|A=B AG A2|
+61,63,"Bourrée à Ribeyrolle","Bourrée 3 temps",3/4,Dminor,"|:""A7""EFG EFG|""Dm""AG FE D2|""A7""EFG EFG|A=B AG A2|
 EFG EFG|""Dm""AG FE D2|""A7""EFG EFG|A6:|
 |:EFG A,=B,^C|""Dm""D2 EF ED|""A7""~^C2 =B,C B,C|""ré""D2 E4|
 EFG A,=B,^C|""Dm""D2 EF ED|""A7""~^C2 =B,C B,C|""Dm""D6:|","2021-08-24 00:00:00","La Bède",
@@ -448,9 +448,9 @@ c2 B2 A2|""Am""F2 G2 A2|""C""~c2 B2 A2|""B7""B4 g2|
 c2 B2 A2|""C""F2 G2 A2|""B7""~A2 G2 F2|1 ""Em""[EGB]4 g2:|2 ""Em""[EGB]2 z2""B7""[FB^d]2||""Em""[GBe]2 z4||","2022-02-28 00:00:00","La Bède",
 63,65,"Bourrée du Brézou","Bourrée 3 temps",3/4,Fmajor,"|:""F""c2 Bc BA|""C7""GA""F""c2 AB|c2 Bc BA|""C7""GA B2 G2|
 ""F""c2 Bc BA|""C7""GA""F""c2 AB|c2 Bc BA|""C7""GA""F""F4:|
-|:""F""c2 Bc BA|""C7""GA""F""F4|~F2 EF GA|""C7""GABG AB|
+|:""F""c2 Bc BA|""C7""GA""F""F4|~F2 EF GA|""C7""GA BG AB|
 ""F""c2 Bc BA|""C7""GA""F""F4|~F2 EF GA|""C7""GE""F""F4:|","2022-06-28 00:00:00","La Bède",
-64,66,"Rigodon à Patacol",Rigodon,2/4,Cmajor,"z2 G2-|:""^enlevé""Gc _Bc|dc c2|cG Ac|cG AF|
+64,66,"Rigodon à Patacol",Rigodon,2/4,Gmixolydian,"z2 G2-|:""^enlevé""Gc _Bc|dc c2|cG Ac|cG AF|
 Gc _Bc|dc c2|GA GA|GF F2:|
 ""^lent""CD EF|GF G=B|A2 GA|GF F2|
 CD EF|GF G=B|A2 GA|GF F2|
@@ -492,8 +492,8 @@ c2 GA BA|""^do""GA""F""F4|1 ""C7""GA GA GF|EF G4:|2 ""C7""GA GA GE|""F""F6||","2
 ""F""F2 GA ""^do""BA|""F""G2 F2 AB|""C7""c2 cB AB|c4 C2:|
 |:""F""F2 GA ""^do""BA|""F""G2 F2 GA|""C7""G2 FE DC|D4 C2|
 ""F""F2 GA ""^do""BA|""F""G2 F2 GA|""C7""G2 FE DE|""F""F4 C2:|","2022-07-19 00:00:00","La Bède",
-73,75,"Bourrée à Mouret","Bourrée 3 temps",3/4,Dminor,"z4 G2|:""^D(m)""~F2 ED CD|E2 A2 =BA|GFED CD|E4 G2|
-~F2 ED CD|E2 A2 =BA|GFED CD|E4 G2:|
+73,75,"Bourrée à Mouret","Bourrée 3 temps",3/4,Dminor,"z4 G2|:""^D(m)""~F2 ED CD|E2 A2 =BA|GF ED CD|E4 G2|
+~F2 ED CD|E2 A2 =BA|GF ED CD|E4 G2:|
 |:F2 ED CB,|A,2 B,A, B,C|D2 EF ED|CD E2 G2|
 F2 ED CB,|A,2 B,A, B,C|1 D2 EF EF|D4 G2:|2 D2 EF EC|D4 G2||","2022-07-19 00:00:00","La Bède",
 74,76,"Lo Becat","Bourrée 3 temps",3/4,Dminor,"|:""Dm""A3 F D2|A2 F2""^mi""E2|""A7""B2 A2 G2|""Dm""A2 F2 D2|
@@ -519,7 +519,7 @@ d2- dc ""^ré""BA|""Gm""G2 G2 AB|""Cm""e2 ec BA|""D7""d2 c2 AB|
 A2 G2|EF GE|A2 G2|E4|
 ""^(Gm)""AG FE|D^C DE|""Dm""FD ""A7""E^C|""Dm""D4:|
 |:""A7""A,=B, ^CA,|""Dm""D2 EF|""A7""ED ^CD|E4|
-A,=B, ^CA,|""Dm""D^CDE|""A7""FDED|^C2 A,2|
+A,=B, ^CA,|""Dm""D^C DE|""A7""FD ED|^C2 A,2|
 A,=B, ^CA,|""Dm""D2 EF|""A7""ED ^CD|E4|
 A,=B, ^CA,|""Dm""D^C DE|""A7""FD E^C|""Dm""D4:|","2022-07-21 00:00:00","La Bède",
 78,80,"Marche à Mouret",Marche,2/4,Dminor,"|:""A7""EF GE|""^(Dm)""A=B AG|""A7""EF GE|F2 ED|
@@ -530,10 +530,10 @@ G2 GE|F2 ED|EF E^C|""Dm""D4:|","2022-07-21 00:00:00","La Bède",
 GE C2 E2|GE G2 c2|""G7""Bc dc BA|""C""G6:|
 |:""C""E2 G2 G2|G2 F2 E2|""G7""D2 F2 F2|EF G2 F2|
 E2 D2 C2|D2 G2 A2|G2 DE F2|DE C2 B,2|""C""C6:|","2022-07-26 00:00:00","La Bède",
-80,82,"Bourrée 3 temps","Bourrée 3 temps",3/4,Dminor,"|:D2 G2 A2|c4 dc|=B2 A4|A=B c2 d2|~d2 cd c=B|A6:|
-A3 =B c2|A2 =B2 A2|~G2 F4|G3 A =BF|
-~A2 G4|A=BAG AB|A2 A=B c2|A2 =B2 A2|
-~G2 F4|D2 G2 A2|=B2 A4|G6||","2022-07-26 00:00:00","La Bède",
+80,82,"Bourrée 3 temps","Bourrée 3 temps",3/4,Gmajor,"|:D2 G2 A2|c4 dc|B2 A4|AB c2 d2|~d2 cd cB|A6:|
+A3 B c2|A2 B2 A2|~G2 =F4|G3 A B=F|
+~A2 G4|AB AG AB|A2 AB c2|A2 B2 A2|
+~G2 =F4|D2 G2 A2|B2 A4|G6||","2022-07-26 00:00:00","La Bède",
 81,83,"Bourrée 3 temps","Bourrée 3 temps",3/4,Fmajor,"""Fm""_A3 G F2|""C7""EF G4|""Fm""_A2 G2 F2|""C7""EF G4|
 ""Fm""_A3 G F2|""C7""EF G4|""Fm""_A2 G2 F2|""C7""EF G4|
 |:""C7""EF G2 G2|c4 B2|G_A G2 F2|E2 C4|
@@ -600,7 +600,7 @@ fe dc|""E7""(3e_ed dd|ed cB|1 ""Am""(3d^c=c ce:|2 ""Am""(3AAA AG||
 ""G""GB dB|gf ed|1 ""C""(3cBc (3dcd|(3eee eG:|2 ""C""(3ccc eg|[egc']4||
 |:""C""(3GEC (3cAF|(3ecA (3GEC|""Dm""(3AFD (3dAF|(3fdA (3dAF|
 ""G""(3BGD (3dBG|(3gdB (3dBG|1 ""C""(3cAF (3eAF|""G""(3dBG (3dBG:|2 ""C""(3ccc eg|[egc']3S e||","2022-12-08 00:00:00","La Bède","Kepa Junkera"
-88,90,L'aspic,"Bourrée 3 temps",3/4,Fmajor,"|:""Dm""AA =BA ^GA|(3FAF D4|EF ED ^CD|ED EF E2|
+88,90,L'aspic,"Bourrée 3 temps",3/4,Dminor,"|:""Dm""AA =BA ^GA|(3FAF D4|EF ED ^CD|ED EF E2|
 AA =BA ^GA|(3FAF D2 F2|""A(7)""E6-|E6:|
 |:""A7""AA ^GF ED|(3^CDC A,=B, CD|EF ED ED|(3^CDC A,4|
 AA ^GF ED|^C2 ED C_B,|A,2 _B,2 ^C2|""Dm""D2- [A,D]4:|","2022-12-24 00:00:00","La Bède","Jean-Marc Delaunay"
@@ -657,11 +657,11 @@ CD EF|""C7""G2 GA|BA GE|""F""F4:|","2022-12-24 00:00:00","La Bède",
 A2 GF ED|C2 A,C A,C|""C7""B,A, B,C DE|1 ""F""F4 C2:|2 ""F""F3 G AB||
 |:cB A2 c2|""C7""B4 GA|B2 cB AG|""F""AG FG AB|
 cB A2 c2|""C7""B4 GA|BG cB AG|1 ""F""F3 G AB:|2 ""F""F4 C2||","2022-12-24 00:00:00","La Bède",
-99,101,"Bourrée des environs de Saint-Angel","Bourrée 3 temps",3/4,Fmajor,"|:""Dm""F3 E D2|""A7""^CD E2 DC|""Dm""DE FE FG|(3ABA GF D2|
+99,101,"Bourrée des environs de Saint-Angel","Bourrée 3 temps",3/4,Dminor,"|:""Dm""F3 E D2|""A7""^CD E2 DC|""Dm""DE FE FG|(3ABA GF D2|
 F3 E D2|""A7""^CD E2 DC|""Dm""DF ED ""_la""E^C|1 ""Dm""D2 D^C DE:|2 ""Dm""D6||
 |:""(A7)""""_la""(3FAF A,=B, ^CD|ED ^C2 ED|^C2 ED C2|DE (3FAF ED|
 (3FAF A,=B, ^CD|ED ^C2 ED|^C2 ED C2|""Dm""D6:|","2022-12-24 00:00:00","La Bède","Raphnin Maurel"
-100,102,Rondeau,Rondeau,2/4,Gmajor,"""_rythme 5-7 (sur mesure 6/8)""E2- (3:2:2E2 E-|E4|E2- (3:2:2E2 E-|E4|
+100,102,Rondeau,Rondeau,2/4,Eminor,"""_rythme 5-7 (sur mesure 6/8)""E2- (3:2:2E2 E-|E4|E2- (3:2:2E2 E-|E4|
 |:""Em""(3:2:2B2 B (3ABLA|(3:2:2G2 E ""(G)""(3:2:2LG2 A|(3:2:2B2 B (3ABLA|G2 E2:|
 ""D""A2 GF|""Em""E>F G/F/G|""D""A2 GF|""Em""(3:2:2E2 F""G""G2|
 ""D""A2 GF|""Em""E>F G/F/G|""D""A2 GF|E""D""D3||","2022-12-24 00:00:00","La Bède",
@@ -773,7 +773,7 @@ F2 GA BG|""C7""AB c4|BA G3 A|""F""F4 G2:|","2022-12-25 00:00:00","La Bède",
 DF G2 A2|B2 A2 G2|B2 A2 F2|1 ""Gm""G6:|2 ""Gm""G4 A2||
 |:""Dm""F2 D2 E2|F2 E2 F2|""Gm""G2 G2 A2|""Dm""F2 D2 G2|
 F2 D2 E2|F2 E2 F2|""Gm""G2 G2 A2|1 ""Dm""D4 G2:|2 ""Dm""D6||","2022-12-25 00:00:00","La Bède",
-118,121,"Valse de la chasse",Valse,3/4,Fmajor,"|:""Dm""DE F2 DG|A6|A=B c3 d|A6|
+118,121,"Valse de la chasse",Valse,3/4,Dminor,"|:""Dm""DE F2 DG|A6|A=B c3 d|A6|
 A=B {AB}A2 G2|""F""F3 E F2|G2 E2 C2|F4 E2|
 ""Dm""DE F2 DG|A6|A=B c3 d|A6|
 A=B {AB}A2 G2|""F""F3 E F2|G2 E2 D2|""C""C6:|
@@ -972,7 +972,7 @@ a3 b a2 ee|""D""fefg fecd|""A""edef ecAc|1 ""E7""BABc ""A""A2 e2:|2 ""E7""BABc "
 ""E7""B3 c dcBd|""A""cece ABcA|""E7""BABc dcBd|1 ""A""cA (3AAA ABcA:|2 ""A""cA (3AAA A2 z2||
 |:""A""efed c2 eA|""D""fA^gA ""A""a3 f|efed c2 ec|""E7""BABc AB (3BBB|
 ""A""efed c2 eA|""D""fA^gA ""A""a3 f|efed c2 ec|1 ""E7""BABc ""A""AAAA:|2 ""E7""BABc ""A""A2 z2||","2023-03-07 00:00:00","La Bède",
-141,146,"Reel du violon monté en vielle",Reel,4/4,Dmajor,"z4 z2 e2|:""A""a3 b a2 ee|""D""fefg fecd|""A""e3 f e2 a2|""D""fedf ""A""e2 A2|
+141,146,"Reel du violon monté en vielle",Reel,4/4,Amixolydian,"z4 z2 e2|:""A""a3 b a2 ee|""D""fefg fecd|""A""e3 f e2 a2|""D""fedf ""A""e2 A2|
 a3 b a2 ee|""D""fefg fecd|""A""edef ecAc|1 ""E7""BABc ""A""A2 e2:|2 ""E7""BABc ""A""A2 A2||
 |:""A""A3 c e2 ee|""D""fedf ""A""e2 ef|ecAc ""E7""BA^GA|[M:2/4] B2 cB|
 [M:4/4] ""A""A2 Ac e2 ee|""D""fedf ""A""e2 ef|1 ecAc ""E7""BA^GB|[M:2/4] ""A""A2 A2:|2 [M:4/4] ecAc ""E7""BABc|[M:2/4] ""A""AB cA||
@@ -1009,22 +1009,22 @@ Bc BA G2-|G2 c3 A|Bc BA G2|G2 G2 A2|
 B2 A2 G2|""B7""F2 G2 A2|""Em""B6|G2 G2 A2|
 Bc BA G2-|G2 c3 A|B6|B2 B2 c2|
 B2 A2 B2|""B7""G2 A2 F2|""Em""E6||","2023-07-05 00:00:00","La Bède","Maider Martineau"
-147,152,Oxato,"Arin arin",2/4,Aminor,"z2 z E|:""Am""A2 ^GB|A=GFE|""Dm""D^CDE|""E7""=CB,A,E|
-""Am""A2 ^GB|A=GFE|""Dm""D^CD_E|""E7""=E3 E""^x4"":|
-|:O""Am""A2 AA|^GABG|A2 AB|c2 c2|
-""Dm""d2 dc|BcdB|""C""c2 cd|edce|
-""Dm""f/f/f fe|defd|""C""e/e/e ed|cdec|
-""E7""d/d/d dc|BcdB|1 ""Am""A4-|A4:|2 ""Am""A/A/A ce|""FIN""a2 z2||
-|:""F""AAFA|""E7""B2 B2|edcB|""F""c2 c2|
-ccAc|""E7""B2 B2|""Am""edcB|A4""^x4""O:|","2023-07-05 00:00:00","La Bède","Maider Martineau"
+147,152,Oxato,"Arin arin",2/4,Aminor,"z2 z E|:""Am""A2 ^GB|A=G FE|""Dm""D^C DE|""E7""=CB, A,E|
+""Am""A2 ^GB|A=G FE|""Dm""D^C D_E|""E7""=E3 E""^x4"":|
+|:O""Am""A2 AA|^GA BG|A2 AB|c2 c2|
+""Dm""d2 dc|Bc dB|""C""c2 cd|ed ce|
+""Dm""f/f/f fe|de fd|""C""e/e/e ed|cd ec|
+""E7""d/d/d dc|Bc dB|1 ""Am""A4-|A4:|2 ""Am""A/A/A ce|""FIN""a2 z2||
+|:""F""AA FA|""E7""B2 B2|ed cB|""F""c2 c2|
+cc Ac|""E7""B2 B2|""Am""ed cB|A4""^x4""O:|","2023-07-05 00:00:00","La Bède","Maider Martineau"
 148,153,"La craba d'Aussau",Saut,2/4,Gmajor,"""^sol""GB dd/e/|""D7""d/c/B/A/ ""G""G2|:""G""GB d2|d/e/d/c/ BA|GA/B/ ""C""cc|c/d/c/B/ ""D7""A2:|
-|:""G""GB dd/e/|dc BA/B/|""C""cB AB/A/|""G""GABA|GB dd/e/|""D7""d/c/B/A/ ""G""G2:|
+|:""G""GB dd/e/|dc BA/B/|""C""cB AB/A/|""G""GA BA|GB dd/e/|""D7""d/c/B/A/ ""G""G2:|
 |:d/c/B/A/ BG|d/c/B/A/ GB/d/|.g.g .g2|GB dd/e/|""D7""d/c/B/A/ ""G""G2:|
 |:[M:6/8] ""D7""cBc ABc|ded e3/2d3/2|cBc ABc|1 ded c3:|2 ded c d2||
 |:""D7""dcB A d2|dcB ABG|A3 ""G""B3|GBc ded|1 ""D7""cBA ""G""G d2:|2 ""D7""cBA ""G""G3||
-|:[M:2/4] G/F/G/A/ BA|GFGD|G/F/G/A/ BA|GFGB|""D7""A/G/F/A/ ""G""G2:|
+|:[M:2/4] G/F/G/A/ BA|GF GD|G/F/G/A/ BA|GF GB|""D7""A/G/F/A/ ""G""G2:|
 |:""C""cc c2|""D7""B/A/B/c/ e2|""G""d>d dg|""D7""fe ""G""dB|
-d/e/d/e/ dB|d/e/d/e/ d2|G/F/G/A/ BA|1 GFGB|""D7""A/G/F/A/ ""G""G2:|2 GFGd|""D7""d/d/e/f/ ""G""g2||","2023-07-05 00:00:00","La Bède",
+d/e/d/e/ dB|d/e/d/e/ d2|G/F/G/A/ BA|1 GF GB|""D7""A/G/F/A/ ""G""G2:|2 GF Gd|""D7""d/d/e/f/ ""G""g2||","2023-07-05 00:00:00","La Bède",
 149,154,"La prunelle",Valse,3/4,Eminor,"""Em""E2 G2 A2|B2 BA Bc|B2 A2 G2|B6|
 B2 e2 f2|""C""g2 f2 e2|""Am""g2 f2 e2|""Em""B6|
 Bc de dc|Bc de dc|B2 c2 B2|""Am""A6|
@@ -1115,16 +1115,16 @@ D2 (3:2:2D2 F|""F""(3:2:2A2 G (3:2:2F2 F|""Dm""(3:2:2G2 E D2|","2023-09-08 00:00
 D3 F|ED EF|GF AG|""A7""E2 E2:|
 |:""F""F3 G|AG =BA|GA =BG|A4|
 GF EF|A2 GF|ED EF|1 ""Dm""(3EFE D2:|2 ""Dm""D2 D2||","2023-09-08 00:00:00","La Bède",
-160,165,"Franc de Bruch",Scottish,2/4,Cmajor,"|:""^sol""G3 d-|d2 de|fg ef|de c2|
+160,165,"Franc de Bruch",Scottish,2/4,Gmixolydian,"|:""^sol""G3 d-|d2 de|fg ef|de c2|
 B2 Bd|cB AG|""^ré""A2 A2|1 ""G""G2 G2|d4:|2 A2 A2||
 |:""^sol""d3 e|""^do""c2 cd|""^sol""B2 Bd|cB AG|
 A2 A2|GA""^fa""F2|FG A_B|cd cA|
 ""^sib""_B2 BG|""^lab""_A2 A2|""^sol""G4|1 GF ED:|2 G2 d2||","2023-10-18 00:00:00","La Bède",
-161,166,"Bolero de Castelló",Boléro,3/4,Aminor,"z4 z E|""Am""AA/^G/ AA/B/ ""E7""c/B/c/A/|""Am""EE/^D/ E=D/E/ ""Dm""F/E/F/D/|""Am""EE/F/ E (3A/B/A/""E7""^GA|
-|:""Am""AA/B/ c/B/c/d/ ""E7""eE|""Am""AA/B/ c/B/c/d/ ""E7""eE|""Am""A>c""E7""B>c B>c|""Am""A3 A""G7""GF|
+161,166,"Bolero de Castelló",Boléro,3/4,Aminor,"z4 z E|""Am""AA/^G/ AA/B/ ""E7""c/B/c/A/|""Am""EE/^D/ E=D/E/ ""Dm""F/E/F/D/|""Am""EE/F/ E(3A/B/A/ ""E7""^GA|
+|:""Am""AA/B/ c/B/c/d/ ""E7""eE|""Am""AA/B/ c/B/c/d/ ""E7""eE|""Am""A>c ""E7""B>c B>c|""Am""A3 A ""G7""GF|
 ""C""EE/F/ GE/F/ G/A/B/c/|""G7""c B2 F GF|DD/E/ FF/A/ GF|""C""G E2 c dc|
-""E7""B/A/^G/A/ B>d cB|""Am""A3 c dc|""E7""B/A/^G/A/ B>d cB|""Am""A>A""A7""B^c de|
-""Dm""g f2 f ed|""Am""cA/B/ cA""E7""B^G:|""Am""A2 A2 z2||","2023-10-18 00:00:00","La Bède",
+""E7""B/A/^G/A/ B>d cB|""Am""A3 c dc|""E7""B/A/^G/A/ B>d cB|""Am""A>A ""A7""B^c de|
+""Dm""g f2 f ed|""Am""cA/B/ cA ""E7""B^G:|""Am""A2 A2 z2||","2023-10-18 00:00:00","La Bède",
 162,167,"Jota de Castelló",Jota,3/4,Amajor,"""A""A2 A2 A2|A2 CD EF|:E2 CD EF|E2 A2 G2|A2 c2 A2|""E7""B2 dc BA|
 B2 BA GF|G2 BA GF|EF ED CB,|1 ""A""A,2 CD EF:|2 ""A""A,2 C2 D2||
 |:E2 c2 B2|A2 C2 D2|E2 B2 A2|""E7""G2 B,2 C2|
@@ -1420,10 +1420,10 @@ c2 B A2 c/c/|c2 B A3|""^rall...""FEF ""C7""GAB|CDE ""F""HF3||","2024-09-21 00:00
 EG EC|""G7""DF DB,|""C""C2 CC|1 C2 (3GAB:|2 C2 z2||
 |:""F""C2 ""C""G2|G2 ""F""A2|F2 ""C""G2|E2 ""F""A2|
 F2 ""C""G2|E2 ""F""A2|F2 ""C""G2|E4|
-""F""F3 G|1 AG FE|""Bb""DC DE|""C""C2 z2:|2 A2 c2|AF""C7""GE|""F""F2 z2||
+""F""F3 G|1 AG FE|""Bb""DC DE|""C""C2 z2:|2 A2 c2|AF ""C7""GE|""F""F2 z2||
 |:""C""GE ""G7""FD|""C""E2 C2|GE ""G7""FD|""C""E2 G2|z4|z4S:|
 ""C""G2 G2|""F""A2 c2|""G7""B2 d2|""C""Hc4||","2024-09-21 00:00:00","La Bède",
-186,191,Kadria,Autre,2/4,Gmajor,"E2 FE|D G2 G|FGA c|c2 B2|
+186,191,Kadria,Autre,2/4,Gmajor,"E2 FE|D G2 G|FG Ac|c2 B2|
 E2 FE|D G2 G|FG AF|G4|
 |:[K:Fmaj]""G""GD ""G7""DG/F/|""C""ED ""F""CA|""F""FD ""C""Cc|""Bb""B""C7""A/G/""F""F2|
 ""G""GD ""G7""DG/F/|""C""ED ""F""CA|""F""FD ""C7""CD/E/|""F""F""^do""F""F""F2:|
@@ -1451,7 +1451,7 @@ E2 FE|D G2 G|FG AF|G4|
 AB AG F2|_EF G4|GA BA GA|F6:|
 |:G2 c2 B2|AB c4|GA B2 AB|cB AG F2|
 G2 c2 B2|AB c4|GA BA GA|F6:|","2025-04-21 00:00:00","La Bède",
-189,194,"Bourrée à Aymé Audit","Bourrée 3 temps",3/4,Gmajor,"z4 A2||A2 GA GF|E2 FG A2|BA GA GF|G4 E2|
+189,194,"Bourrée à Aymé Audit","Bourrée 3 temps",3/4,Adorian,"z4 A2||A2 GA GF|E2 FG A2|BA GA GF|G4 E2|
 A2 GA GF|E2 FG A2|BA GA GF|G6||
 E2 F2 GF|E2 F2 GF|E2 F3 G|A2 GA Bc|
 B4 A2|E4 A2|G6-|G4 EF|
@@ -1462,10 +1462,10 @@ A2 GA BA|1 G4 EF:|2 G4 A2||","2025-04-21 00:00:00","La Bède",
 CFFE""F""F3 G|AFAB c2 Ac|BAGF""Eb""E2 EF|1 GBGE""F""F2 CF:|2 GBGE""F""F4||
 |:""F""A2 F""^(Bb)""B2 G""F""c2-|cdc=B c2 Ac|BAGF""Eb""E2 EF|GBGF E2 C2|
 ""F""A2 F""^(Bb)""B2 G""F""c2-|cdc=B c2 Ac|BAGF""Eb""E2 EF|GBGE""F""F4:|","2025-05-10 00:00:00","La Bède","Grégory Jolivet"
-191,196,"Fial de lana","Bourrée 3 temps",3/4,Dminor,"|:""F""F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE F2 EF|""C""G3 A G2|
-""F""F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE F2 EF|""C""G6:|
-|:""F""F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE D2 =B,2|""C""C2 =B,D EF|
-""F""F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE D2 =B,2|""C""C2 D2 E2:|","2025-05-10 00:00:00","La Bède",
+191,196,"Fial de lana","Bourrée 3 temps",3/4,Gmajor,"|:""F""=F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE =F2 EF|""C""G3 A G2|
+""F""=F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE =F2 EF|""C""G6:|
+|:""F""=F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE D2 B,2|""C""C2 B,D E=F|
+""F""=F4 F2|""G""""_modal""E2 D4|""G7""""_modal""DE D2 B,2|""C""C2 D2 E2:|","2025-05-10 00:00:00","La Bède",
 192,197,"Lo plancher tremblant","Bourrée 3 temps",3/4,Cmixolydian,"z4 D2|:""C""E4 F2|""G7""D2 C2 D2|""C""E3 E E2-|E2 C2 D2|
 E4 F2|""G7""D2 C2 D2|""C""E3 E E2-|E3 E E2|
 |:""Gm""G,A, B,2 C2|B,C D2 E2|""C""C4 D2|""Gm""B,2 G,4|
@@ -1507,11 +1507,11 @@ z2 F2 G2|:""F""A2 G2 F2|""C""G2 A2 B2|""Dm""~A3 G F2-|F2 F2 E2|
 [Dd]6-|H[Dd]6||","2025-05-13 00:00:00","La Bède",
 194,199,Betti,Fandango,3/4,Dminor,"%%text Structure : ABAB C ABCA
 ""Dm""[DFA]3 [DFA] [DFA]2|[DFA]2 DE FG|:""Dm""A2 DE FG|A2 DE FG|""F""A3 A A2|z2 B2 A2|
-""Bb""D2 DE F2|DE F2 D2|""C""ECFC G2|z2 DE FG|
+""Bb""D2 DE F2|DE F2 D2|""C""EC FC G2|z2 DE FG|
 ""Dm""A2 DE FG|A2 DE FG|""F""A3 A A2|z2 B2 A2|
 ""Bb""D2 DE F2|""C""E2 F2 G2|""F""[CF]6|1 z2 DE FG:|2 z2 F2 G2||
 |:""F""A2 c2 A2-|A2 F2 G2|A2 c2 A2-|A2 F2 E2|
-""Bb""D2 DE F2|DE F2 D2|""C""ECFC G2-|G2 F2 G2|
+""Bb""D2 DE F2|DE F2 D2|""C""EC FC G2-|G2 F2 G2|
 ""_puis""""F""A2 c2 A2-|A2 F2 G2|A2 c2 A2-|A2 F2 E2|
 ""Bb""D2 DE F2|""C""E2 F2 G2|""F""[CF]6|1 ""^et vers C""z2 F2 G2:|2 z2 DE FG||
 |:""Dm""AFD AFD|AFD AFD|""Bb""BFD BFD|BFD BFD|
@@ -1647,8 +1647,8 @@ fed fed|fed fed|""Am""c6-|1 c4z(3f/e/d/:|2 c6||","2026-07-09 00:00:00","La Bède
 ^f2 e2 d2|e4 e2|e2 d2 c2|B2 c2 d2|
 e2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|
 ^f2 e2 d2|e4 e2|c2 d2 B2|A6:|
-|:d6|c6|B3 dcB|A2 B2 c2|
-d6|c6|B3 dcB|A2 B2 c2:|
+|:d6|c6|B3 d cB|A2 B2 c2|
+d6|c6|B3 d cB|A2 B2 c2:|
 e2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|
 ^f2 e2 d2|e4 e2|e2 d2 c2|B2 c2 d2|
 e2 A2 e2|A2 e2 A2|^f2 e2 d2|e4 e2|
