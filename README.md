@@ -3,7 +3,7 @@
 Base de tunes en notation ABC publiée depuis [cadence-databases](https://la-bede.github.io/cadence-databases/), lisible par tous.
 A database of tunes in ABC notation, published from [cadence-databases](https://la-bede.github.io/cadence-databases/), readable by anyone.
 
-202 tunes · 207 settings · 66 recordings — publiée le / published on 2026-12-15 22:54:38.
+202 tunes · 207 settings · 66 recordings — publiée le / published on 2026-12-16 01:00:12.
 
 **Consulter / browse:** sur le site, en bas de page, choisir « Base La Bède » / on the site, choose “Base La Bède” at the bottom of the page.
 

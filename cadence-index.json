@@ -1,6 +1,6 @@
 {
- "id": "cadence-databases",
- "name": "cadence-databases",
+ "id": "la-bede",
+ "name": "Base La Bède",
  "tuneUrl": "https://la-bede.github.io/cadence-databases/tunes/{tune}",
  "settingUrl": "https://la-bede.github.io/cadence-databases/tunes/{tune}#setting{setting}",
  "settings": {
